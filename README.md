@@ -1,14 +1,88 @@
-<!-- Animated Header -->
+<!-- ============================== HEADER ============================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0e75b6,100:f85d7f&height=200&section=header&text=Abdullah%20Kamal&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Senior%20Software%20Engineer%20%E2%80%A2%20Full%20Stack%20.NET%20%E2%80%A2%20Systems%20Architect&descAlignY=58&descSize=18&animation=fadeIn" alt="Abdullah Kamal — Senior Software Engineer" />
+</p>
+
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%">
+  <img src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="12%">
   <h1>👋 Hey, I'm <span style="color:#f85d7f">Abdullah Kamal</span></h1>
   <h3>🚀 Senior Software Engineer | Full Stack .NET Developer | Solutions & Systems Architect</h3>
-  
+
+  <a href="https://github.com/ak4m410x01">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=0E75B6&center=true&vCenter=true&width=620&lines=Building+production-grade+.NET+%26+React+systems;Clean+Architecture+%E2%80%A2+CQRS+%E2%80%A2+Microservices;Performance+%E2%80%A2+Security+%E2%80%A2+Scalability;ICPC+ECPC+2022+%E2%80%94+Rank+%2321+%2F+300%2B+Teams;Open+to+Senior+%2F+Lead+opportunities+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+
   <p>
     <img src="https://komarev.com/ghpvc/?username=ak4m410x01&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
     <img src="https://img.shields.io/badge/Open%20to%20Opportunities-Yes!-brightgreen" alt="Open to Opportunities" />
     <img src="https://img.shields.io/badge/Status-Actively%20Building-blue" alt="Actively Building" />
+    <img src="https://img.shields.io/badge/Experience-3%2B%20Years-orange" alt="3+ Years Experience" />
+    <img src="https://img.shields.io/badge/Based%20in-Cairo%2C%20Egypt-red" alt="Based in Cairo, Egypt" />
   </p>
+
+  <p>
+    <a href="https://drive.google.com/file/d/1tCi71RwozvA6SH-KT-XtZad9-Rx9alqv/view"><img src="https://img.shields.io/badge/📄%20Download%20My%20Resume-4285F4?style=for-the-badge" alt="Download Resume"></a>
+    <a href="mailto:abdullah.kamal0x01@gmail.com"><img src="https://img.shields.io/badge/✉️%20Hire%20Me-f85d7f?style=for-the-badge" alt="Hire Me"></a>
+    <a href="https://ak4m410x01.vercel.app"><img src="https://img.shields.io/badge/🌐%20Portfolio-000000?style=for-the-badge" alt="Portfolio"></a>
+  </p>
+
+  <sub>
+    <a href="#-at-a-glance">At a Glance</a> •
+    <a href="#-about-me">About</a> •
+    <a href="#-technical-stack">Stack</a> •
+    <a href="#-professional-experience">Experience</a> •
+    <a href="#-featured-projects">Projects</a> •
+    <a href="#-achievements--certifications">Achievements</a> •
+    <a href="#-github-analytics">Stats</a> •
+    <a href="#-lets-build-something-amazing">Contact</a>
+  </sub>
+</div>
+
+---
+
+## ⚡ At a Glance
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+**👔 For Recruiters & HR**
+
+| | |
+|---|---|
+| **Role** | Senior Software Engineer |
+| **Experience** | 3+ years in production systems |
+| **Current** | National Quality Stores Foundation (ERP) |
+| **Location** | Cairo, Egypt · Open to remote & relocation discussions |
+| **Looking for** | Senior Full Stack / Backend / Tech Lead roles |
+| **Languages** | Arabic (Native) · English (Professional) |
+
+</td>
+    <td width="50%" valign="top">
+
+**🧑‍💻 For Tech Managers & Engineers**
+
+| | |
+|---|---|
+| **Core** | C# · .NET 6–10 · ASP.NET Core · EF Core · Dapper |
+| **Frontend** | React · Next.js · TypeScript · Tailwind |
+| **Data** | SQL Server · PostgreSQL · MongoDB · Redis |
+| **Architecture** | Clean Architecture · CQRS · Microservices · DDD |
+| **Ops** | Docker · Kubernetes · Azure · AWS · GitHub Actions |
+| **Security** | JWT + Refresh Tokens · OAuth 2.0 · RBAC · OTP/2FA |
+
+</td>
+  </tr>
+</table>
+
+### 📊 Impact in Numbers
+
+<div align="center">
+
+| ⚡ **40%** | 🗄️ **25%** | 🛡️ **99.9%** | 🏆 **#21 / 300+** | 👨‍🏫 **1,000+** |
+|:---:|:---:|:---:|:---:|:---:|
+| less manual reporting effort (ERP dashboards) | faster DB queries (indexing + Redis) | uptime on defence-grade systems | ICPC ECPC 2022 (Top 7%) | students & juniors mentored |
+
 </div>
 
 ---
@@ -49,7 +123,6 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 - 🌟 **Leadership & Mentorship** – Mentored 1,000+ students and junior engineers in programming, data structures, and competitive programming, with a focus on building lasting habits, not just answering questions.
 - 📚 **Relentless Learning** – Consistently exploring emerging architectural patterns, cloud-native tooling, and modern .NET features to stay ahead and bring that knowledge into production.
 
-
 ### 🚀 My Development Philosophy
 > *"The measure of good software isn't whether it works on the day it ships — it's whether it can be understood, extended, and trusted a year later. I build with that engineer in mind: security by design, performance backed by data, and architecture that respects the people who maintain it."*
 
@@ -57,114 +130,164 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 ## 🛠 Technical Stack
 
-### **Backend & .NET Ecosystem**
-`C#`, `.NET Framework 4.x`, `.NET 6/7/8/9/10`, `ASP.NET Core`, `Web API`, `MVC`, `Minimal APIs`, `Entity Framework Core`, `Dapper`, `LINQ`, `SignalR`, `gRPC`, `MediatR`, `AutoMapper`, `Mapster`, `FluentValidation`, `xUnit`, `NUnit`, `Moq`, `Fluent API`, `Background Services`, `Hangfire`, `Payment & API Integrations`
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,java,py,c,cpp,react,nextjs,nodejs,spring,tailwind,bootstrap,html,css&perline=16" alt="Languages & Frameworks" />
+    <br/><br/>
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,rabbitmq,docker,kubernetes,aws,azure,nginx,jenkins,githubactions,git,github,linux,postman,visualstudio,vscode&perline=18" alt="Data, Cloud & Tools" />
+  </a>
+</p>
 
-### **Architecture & Design Patterns**
-`Clean Architecture`, `Microservices`, `CQRS`, `Mediator`, `Repository Pattern`, `Unit of Work`, `Specification Pattern`, `Factory Pattern`, `Strategy Pattern`, `SOLID Principles`, `DRY`, `KISS`, `YAGNI`, `Domain-Driven Design`, `REST API Design`, `3-Tier Architecture`, `Scalable & Maintainable Systems`
+<details open>
+<summary><b>📚 Full skill list (click to collapse)</b></summary>
+<br/>
 
-### **Frontend Development**
-`HTML5`, `CSS3`, `Bootstrap`, `Tailwind CSS`, `JavaScript (ES6+)`, `TypeScript`, `jQuery`, `Ajax`, `Razor Pages`, `Blazor`, `React`, `Next.js`, `Responsive Design`, `Cross-Browser Compatibility`, `UI/UX Principles`, `Performance Optimization`
+| Area | Skills |
+|---|---|
+| **⚙️ Backend & .NET Ecosystem** | `C#`, `.NET Framework 4.x`, `.NET 6/7/8/9/10`, `ASP.NET Core`, `Web API`, `MVC`, `Minimal APIs`, `Entity Framework Core`, `Dapper`, `LINQ`, `SignalR`, `gRPC`, `MediatR`, `AutoMapper`, `Mapster`, `FluentValidation`, `xUnit`, `NUnit`, `Moq`, `Fluent API`, `Background Services`, `Hangfire`, `Payment & API Integrations`, `RabbitMQ`, `Node.js`, `Spring Boot` |
+| **🏗️ Architecture & Design Patterns** | `Clean Architecture`, `Microservices`, `CQRS`, `Mediator`, `Repository Pattern`, `Unit of Work`, `Specification Pattern`, `Factory Pattern`, `Strategy Pattern`, `SOLID Principles`, `DRY`, `KISS`, `YAGNI`, `Domain-Driven Design`, `REST API Design`, `3-Tier Architecture`, `Scalable & Maintainable Systems` |
+| **🎨 Frontend Development** | `HTML5`, `CSS3`, `Bootstrap`, `Tailwind CSS`, `JavaScript (ES6+)`, `TypeScript`, `jQuery`, `Ajax`, `Razor Pages`, `Blazor`, `React`, `Next.js`, `Responsive Design`, `Cross-Browser Compatibility`, `UI/UX Principles`, `Performance Optimization` |
+| **🗄️ Databases & Caching** | `SQL Server`, `PostgreSQL`, `MySQL`, `MongoDB`, `Redis`, `Database Design`, `Query Optimization`, `Indexing`, `Stored Procedures`, `Views`, `Transactions`, `ACID Properties`, `Data Migration`, `Backup & Recovery`, `High Availability & Scalability` |
+| **☁️ DevOps & Cloud Technologies** | `Docker`, `Docker Compose`, `Kubernetes`, `Azure`, `AWS`, `CI/CD Pipelines`, `GitHub Actions`, `Jenkins`, `NGINX`, `HAProxy`, `IIS`, `Apache`, `Load Balancing`, `Reverse Proxies`, `Monitoring`, `Health Checks`, `Centralized Logging (Seq)`, `Linux Administration`, `Production-Ready Deployments` |
+| **🛡️ Security & Identity Management** | `JWT Tokens`, `Refresh Tokens`, `OAuth 2.0`, `OpenID Connect`, `ASP.NET Core Identity`, `Role-Based Access Control`, `Policy-Based Authorization`, `Claims Transformation`, `Data Encryption`, `Input Validation`, `XSS & CSRF Protection`, `SQL Injection Prevention`, `Secure Payment Workflows` |
+| **🧰 Tools & Platforms** | `Git`, `GitHub`, `GitLab`, `Postman`, `Apidog`, `Swagger`, `Swashbuckle`, `Visual Studio`, `VS Code`, `Rider`, `Linux`, `Windows Server`, `Payment Gateways`, `Twilio`, `SendGrid`, `Serilog`, `HealthChecks`, `Debugging & Profiling Tools`, `AI Agents (Claude, Codex)` |
+| **🔤 Programming Languages** | `C#`, `TypeScript`, `JavaScript (ES6+)`, `Java`, `Python`, `C`, `C++` |
+| **🔁 Methodologies & Best Practices** | `Agile`, `Scrum`, `Kanban`, `TDD`, `BDD`, `Code Reviews`, `Pair Programming`, `Clean Code`, `Refactoring`, `Documentation`, `API Versioning`, `Error Handling`, `Performance Testing`, `Security Testing`, `Scalable Architecture Design` |
 
-### **Databases & Caching**
-`SQL Server`, `PostgreSQL`, `MySQL`, `MongoDB`, `Redis`, `Database Design`, `Query Optimization`, `Indexing`, `Stored Procedures`, `Views`, `Transactions`, `ACID Properties`, `Data Migration`, `Backup & Recovery`, `High Availability & Scalability`
-
-### **DevOps & Cloud Technologies**
-`Docker`, `Docker Compose`, `Kubernetes`, `Azure`, `AWS`, `CI/CD Pipelines`, `GitHub Actions`, `NGINX`, `HAProxy`, `IIS`, `Apache`, `Load Balancing`, `Reverse Proxies`, `Monitoring`, `Health Checks`, `Centralized Logging (Seq)`, `Production-Ready Deployments`
-
-### **Security & Identity Management**
-`JWT Tokens`, `Refresh Tokens`, `OAuth 2.0`, `OpenID Connect`, `ASP.NET Core Identity`, `Role-Based Access Control`, `Policy-Based Authorization`, `Claims Transformation`, `Data Encryption`, `Input Validation`, `XSS & CSRF Protection`, `SQL Injection Prevention`, `Secure Payment Workflows`
-
-### **Tools & Platforms**
-`Git`, `GitHub`, `GitLab`, `Postman`, `Apidog`, `Swagger`, `Swashbuckle`, `Visual Studio`, `VS Code`, `Rider`, `Linux`, `Windows Server`, `Payment Gateways`, `Twilio`, `SendGrid`, `Serilog`, `HealthChecks`, `Debugging & Profiling Tools`
-
-### **Methodologies & Best Practices**
-`Agile`, `Scrum`, `Kanban`, `TDD`, `BDD`, `Code Reviews`, `Pair Programming`, `Clean Code`, `Refactoring`, `Documentation`, `API Versioning`, `Error Handling`, `Performance Testing`, `Security Testing`, `Scalable Architecture Design`
+</details>
 
 ---
 
 ## 💼 Professional Experience
 
-### **🏢 Senior Software Engineer** — *National Quality Stores Foundation* `(10/2024 – Present)`
+### 🏢 Senior Software Engineer — *National Quality Stores Foundation*
+`10/2024 – Present` · 📍 Riyadh, Saudi Arabia
 > **ERP Modernisation & Performance Engineering** – Overhauling a legacy ERP platform serving finance, HR, and inventory teams across multiple business units
-- Reduced database query execution times by 25% through targeted index design, query refactoring, and a Redis distributed caching layer
-- Implemented fine-grained RBAC with complete audit trails across all financial, HR, and inventory modules — no permission gap left unaddressed
-- Containerised all application services with Docker, eliminating environment-related deployment failures and making every release predictable
-- Delivered real-time cross-department reporting dashboards that reduced manual reporting effort by 40% and accelerated business decisions
+- Reduced database query execution times by **25%** through targeted index design, query refactoring, and a Redis distributed caching layer
+- Implemented fine-grained **RBAC with complete audit trails** across all financial, HR, and inventory modules — no permission gap left unaddressed
+- Containerised all application services with **Docker**, eliminating environment-related deployment failures and making every release predictable
+- Delivered real-time cross-department reporting dashboards that **reduced manual reporting effort by 40%** and accelerated business decisions
 
-### **💂 Full Stack Developer** — *Egyptian Armed Forces* `(05/2025 – 10/2025)`
+### 💂 Full Stack Developer — *Egyptian Armed Forces*
+`05/2025 – 10/2025` · 📍 Cairo, Egypt
 > **Defence-Grade Systems Engineering** – Architected and maintained high-availability platforms for national security operations, where downtime and data exposure carry consequences far beyond a standard incident report
-- Designed multi-layered security architectures protecting classified operational data against both internal and external threat vectors
-- Built real-time system health monitoring and automated alerting pipelines to maintain 99.9% uptime under operational pressure
-- Authored and stress-tested comprehensive disaster recovery and business continuity runbooks used by the entire operations team
-- Led rigorous QA cycles and structured code reviews ensuring every release met military-grade reliability and security standards
+- Designed **multi-layered security architectures** protecting classified operational data against both internal and external threat vectors
+- Built real-time system health monitoring and automated alerting pipelines to maintain **99.9% uptime** under operational pressure
+- Authored and stress-tested comprehensive **disaster recovery and business continuity** runbooks used by the entire operations team
+- Led rigorous QA cycles and structured code reviews ensuring every release met **military-grade reliability and security standards**
 
-### **💻 .NET Developer** — *Soft Forte* `(09/2024 – 04/2025)`
+### 💻 .NET Developer — *Soft Forte*
+`09/2024 – 04/2025` · 📍 Cairo, Egypt
 > **Custom Application Development** – Built secure, high-performance web applications for a diverse client portfolio while raising the engineering bar across the team
-- Refactored legacy projects to Clean Architecture and CQRS, measurably improving testability and cutting new-engineer onboarding time
-- Established a unit and integration testing culture that drove production bug rates down by 15% and gave the team genuine confidence in releases
-- Integrated third-party services and payment gateways with structured error handling and full transaction rollback support
+- Refactored legacy projects to **Clean Architecture and CQRS**, measurably improving testability and cutting new-engineer onboarding time
+- Established a unit and integration testing culture that drove **production bug rates down by 15%** and gave the team genuine confidence in releases
+- Integrated third-party services and **payment gateways** with structured error handling and full transaction rollback support
 - Delivered pixel-accurate, fully responsive front-end implementations across all assigned client projects on schedule and within scope
 
-### **🌍 Back-End Developer (Freelance)** — *Upwork* `(07/2024 – Present)`
+### 🌍 Back-End Developer (Freelance) — *Upwork*
+`07/2024 – Present` · 📍 Remote
 > **International Client Engagements** – Delivering scoped .NET Core solutions for clients across industries and time zones, trusted to work autonomously and communicate technical complexity clearly
-- Designed and delivered well-documented, versioned RESTful APIs with thorough automated test coverage for multiple international clients
-- Diagnosed and resolved critical performance and stability issues in existing production systems under time pressure with zero service disruption
-- Provided architecture consultation on technology stack selection and system design trade-offs, helping clients avoid costly late-stage rework
-- Maintained consistent top-rated delivery through clear, proactive communication and disciplined on-time, in-scope execution
+- Designed and delivered well-documented, **versioned RESTful APIs** with thorough automated test coverage for multiple international clients
+- Diagnosed and resolved critical performance and stability issues in existing production systems under time pressure with **zero service disruption**
+- Provided **architecture consultation** on technology stack selection and system design trade-offs, helping clients avoid costly late-stage rework
+- Maintained consistent **top-rated delivery** through clear, proactive communication and disciplined on-time, in-scope execution
 
 ---
 
 ## 🚀 Featured Projects
 
-### **🎖️ [ROCSystem](https://github.com/ak4m410x01/ROCSystem)**  
-**Reserve Officers College System** | `ASP.NET Core` `MVC` `Entity Framework` `Bootstrap` `RBAC`  
+<div align="center">
+
+| Project | What it is | Stack | Key Result |
+|---|---|---|---|
+| 🎖️ [**ROCSystem**](https://github.com/ak4m410x01/ROCSystem) | Reserve Officers College System | ASP.NET Core · MVC · EF · RBAC | ⏱️ −35% admin processing time |
+| 🏢 [**ERP Systems**](https://github.com/ak4m410x01/ERP-Systems) | Enterprise Resource Planning Suite | ASP.NET Core · SQL Server · Redis · Docker | 📉 −40% manual effort |
+| 🛒 [**LBSNEE**](https://github.com/ak4m410x01/LBSNEE) | Localised E-Commerce API | Web API · Redis · PostgreSQL · Docker | ⚡ +30% API response speed |
+| 🏠 [**Sakany**](https://github.com/ak4m410x01/Sakany) | Real Estate Platform API | ASP.NET Core · CQRS · JWT · Twilio | 🔐 Refresh-token rotation + SMS |
+| 🛍️ [**E-Commerce API**](https://github.com/ak4m410x01/ECommerceAPI) | Full E-Commerce Solution | ASP.NET Core · Stripe · PayPal · OTP | 💳 OTP-verified checkout |
+| 📝 [**Examination Platform**](https://github.com/ak4m410x01/Examination-Platform) | Secure Online Assessment System | ASP.NET Core · Docker sandboxing | 🧪 Isolated code execution |
+| 💪 [**Gym Management**](https://github.com/ak4m410x01/Gym-Management) | Fitness Centre Management System | ASP.NET Core · RBAC · Scheduling | 🤖 Automated billing & renewals |
+
+<sub>👇 Expand any project below for the full technical breakdown</sub>
+
+</div>
+
+<details>
+<summary><b>🎖️ ROCSystem — Reserve Officers College System</b> &nbsp;<code>06/2025 – 10/2025</code></summary>
+<br/>
+
+**[ROCSystem](https://github.com/ak4m410x01/ROCSystem)** | `ASP.NET Core` `MVC` `Entity Framework` `Bootstrap` `RBAC`
 - Built a secure, multi-tenant .NET platform managing officer records, administrative workflows, and internal scheduling for the Egyptian Reserve Officers College
 - Automated complex manual processes, cutting administrative processing time by 35% and reducing data-entry errors significantly
 - Implemented military-grade security protocols — hardened access controls, encrypted data at rest, and full audit logging for every sensitive operation
 - Designed for modularity and extensibility from the ground up, enabling new functional modules to be added without disrupting existing operations
+</details>
 
-### **🏢 [ERP Systems](https://github.com/ak4m410x01/ERP-Systems)**  
-**Enterprise Resource Planning Suite** | `C#` `ASP.NET Core` `SQL Server` `Redis` `Docker` `Clean Architecture`  
+<details>
+<summary><b>🏢 ERP Systems — Enterprise Resource Planning Suite</b> &nbsp;<code>10/2025 – Present</code></summary>
+<br/>
+
+**[ERP Systems](https://github.com/ak4m410x01/ERP-Systems)** | `C#` `ASP.NET Core` `SQL Server` `Redis` `Docker` `Clean Architecture`
 - Engineered a production ERP platform unifying finance, HR, inventory, and sales operations across multiple business units with a single, consistent data model
 - Implemented granular role-based access control with complete audit trails — every permission change, data access, and transaction recorded and queryable
 - Automated core business workflows, reducing manual effort by 40% and removing bottlenecks that previously required human intervention at every step
 - Delivered real-time cross-department reporting dashboards that turned raw operational data into actionable business intelligence
+</details>
 
-### **🛒 [LBSNEE](https://github.com/ak4m410x01/LBSNEE)**  
-**Localised E-Commerce API** | `ASP.NET Core Web API` `Redis` `Docker` `PostgreSQL` `Load Balancing`  
+<details>
+<summary><b>🛒 LBSNEE — Localised E-Commerce API</b> &nbsp;<code>08/2024 – 12/2024</code></summary>
+<br/>
+
+**[LBSNEE](https://github.com/ak4m410x01/LBSNEE)** | `ASP.NET Core Web API` `Redis` `Docker` `PostgreSQL` `Load Balancing`
 - Engineered a high-performance shopping API directly connecting customers with regional clothing retailers, optimised for low latency under concurrent load
 - Applied advanced Redis caching strategies that delivered a 30% improvement in API response times — measured, not estimated
 - Designed a containerised microservices architecture with load balancing that scales horizontally without requiring architectural rework as traffic grows
 - Integrated real-time inventory management and order tracking systems keeping product availability data consistently accurate
+</details>
 
-### **🏠 [Sakany](https://github.com/ak4m410x01/Sakany)**  
-**Real Estate Platform API** | `ASP.NET Core` `JWT` `Twilio` `CQRS` `PostgreSQL` `Dapper`  
+<details>
+<summary><b>🏠 Sakany — Real Estate Platform API</b> &nbsp;<code>06/2024 – 07/2024</code></summary>
+<br/>
+
+**[Sakany](https://github.com/ak4m410x01/Sakany)** | `ASP.NET Core` `JWT` `Twilio` `CQRS` `PostgreSQL` `Dapper`
 - Built a full-featured real estate API covering property listing, search, rental, purchase, and appointment booking in a single cohesive platform
 - Implemented JWT authentication with refresh-token rotation and RBAC — session security handled at the architecture level, not bolted on
 - Integrated Twilio for real-time SMS notifications covering appointment confirmations, property status updates, and booking reminders
 - Applied CQRS to cleanly separate read and write concerns, optimising query performance without compromising command integrity
+</details>
 
-### **🛍️ [E-Commerce API](https://github.com/ak4m410x01/ECommerceAPI)**  
-**Full E-Commerce Solution** | `ASP.NET Core` `Payment Integration` `OTP` `Redis` `Docker` `Microservices`  
+<details>
+<summary><b>🛍️ E-Commerce API — Full E-Commerce Solution</b> &nbsp;<code>05/2024 – 07/2024</code></summary>
+<br/>
+
+**[E-Commerce API](https://github.com/ak4m410x01/ECommerceAPI)** | `ASP.NET Core` `Payment Integration` `OTP` `Redis` `Docker` `Microservices`
 - Built a production-ready e-commerce backend supporting complete cart, order, checkout, and fulfilment workflows with full transactional integrity
 - Integrated Stripe and PayPal payment gateways with secure, OTP-verified checkout flows and automated rollback on failed transactions
 - Implemented two-factor authentication for account security and fine-grained authorisation for all sensitive operations
 - Designed a microservices-based order processing engine that allows individual services to scale and deploy independently
+</details>
 
-### **📝 [Examination Platform](https://github.com/ak4m410x01/Examination-Platform)**  
-**Secure Online Assessment System** | `ASP.NET Core` `Docker` `Isolated Execution` `Real-time Monitoring`  
+<details>
+<summary><b>📝 Examination Platform — Secure Online Assessment System</b> &nbsp;<code>02/2024 – 04/2024</code></summary>
+<br/>
+
+**[Examination Platform](https://github.com/ak4m410x01/Examination-Platform)** | `ASP.NET Core` `Docker` `Isolated Execution` `Real-time Monitoring`
 - Built a tamper-resistant assessment platform with Docker-based code execution sandboxing — every submission isolated, preventing any cross-candidate interference
 - Implemented real-time proctoring signals and automated plagiarism detection to enforce academic integrity at scale without manual oversight
 - Developed a scalable assessment engine supporting multiple question formats, time constraints, and automated grading with configurable scoring rules
 - Enforced submission security through browser activity monitoring and behavioural anomaly detection during live exam sessions
+</details>
 
-### **💪 [Gym Management Application](https://github.com/ak4m410x01/Gym-Management)**  
-**Fitness Centre Management System** | `ASP.NET Core` `RBAC` `Scheduling` `Membership Management`  
+<details>
+<summary><b>💪 Gym Management Application — Fitness Centre Management System</b> &nbsp;<code>02/2024 – 03/2024</code></summary>
+<br/>
+
+**[Gym Management Application](https://github.com/ak4m410x01/Gym-Management)** | `ASP.NET Core` `RBAC` `Scheduling` `Membership Management`
 - Built a complete fitness centre management platform with multi-tier RBAC covering admins, trainers, and members — each role seeing only what it needs
 - Automated membership billing cycles, renewal reminders, and expiry notifications, eliminating front-desk manual follow-up entirely
 - Developed a class and personal training scheduling engine handling bookings, cancellations, waitlists, and facility capacity constraints
 - Created a business analytics dashboard giving managers real-time visibility into membership trends, attendance, and revenue performance
+</details>
 
 > 💡 **Technical Insight:** Every project follows **Clean Architecture**, ships with **comprehensive documentation**, **automated test coverage**, and **production-ready deployment configurations** — because code that can't be deployed confidently isn't finished.
 
@@ -172,20 +295,33 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 ## 🏆 Achievements & Certifications
 
-### **Competitive Programming**
-- 🥇 **ICPC ECPC 2022 — Top 7% (Rank #21 / 300+ Teams)** — Egyptian Collegiate Programming Contest  
-- ⚡ **Active Competitive Programmer** — Codeforces: [ak4m410x01](https://codeforces.com/profile/ak4m410x01), LeetCode: [ak4m410x01](https://leetcode.com/ak4m410x01)  
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🥇 Competitive Programming
+- 🥇 **ICPC ECPC 2022 — Top 7% (Rank #21 / 300+ Teams)** — Egyptian Collegiate Programming Contest
+- ⚡ **Active Competitive Programmer** — Codeforces: [ak4m410x01](https://codeforces.com/profile/ak4m410x01), LeetCode: [ak4m410x01](https://leetcode.com/ak4m410x01)
   *Consistently solving complex algorithmic problems — the same analytical discipline that informs every architecture decision I make professionally.*
 
-### **Education & Certifications**
-- 🎓 **.NET Developer Program** — Digital Egypt Pioneers Initiative (DEPI) 2024  
-- 📜 **Bachelor of Computer Science** — Faculty of Computers and AI, Sohag University (2020–2024)  
+</td>
+    <td width="50%" valign="top">
+
+### 🎓 Education & Certifications
+- ⚛️ **React Frontend Development Diploma** — Route Academy *(05/2026 – Present)*
+- 🎓 **.NET Developer Program** — Digital Egypt Pioneers Initiative (DEPI) 2024
+  *Recognised for outstanding capstone project delivery.*
+- 📜 **Bachelor of Computer Science** — Faculty of Computers and AI, Sohag University (2020–2024)
   *Graduated with a strong grounding in software engineering fundamentals, data structures, algorithms, and systems design.*
 
-### **Community Leadership**
-- 👨‍🏫 **Technical Instructor** — ATHAR Team  
+</td>
+  </tr>
+</table>
+
+### 🤝 Community Leadership
+- 👨‍🏫 **Technical Instructor** — ATHAR Team `(12/2022 – 11/2023)`
   *Trained 100+ students in Networking Fundamentals and Linux Administration — practical, hands-on sessions focused on building real competence, not just passing exams.*
-- 🤝 **Mentor & Community Builder** — ICPC Sohag University Community  
+- 🤝 **Mentor & Community Builder** — ICPC Sohag University Community `(12/2021 – 11/2022)`
   *Mentored 1,000+ students in C++, data structures, algorithms, and competitive programming — investing in the next generation of engineers with the same patience and rigour I'd want from a mentor.*
 
 ---
@@ -194,17 +330,12 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 <div align="center">
 
-### **🔥 Contribution Streak**
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=ak4m410x01&theme=radical&fire=DD2727&currStreakNum=FFFFFF&currStreakLabel=FFFFFF)
+<img height="170" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=ak4m410x01&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&include_all_commits=true" alt="GitHub Stats" />
+<img height="170" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=ak4m410x01&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&exclude_repo=github-readme-stats,ak4m410x01.github.io" alt="Top Languages" />
 
-### **📊 Profile Overview**
-![GitHub Stats](https://denvercoder1-github-readme-stats.vercel.app/api?username=ak4m410x01&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&include_all_commits=true)
+<img src="https://streak-stats.demolab.com?user=ak4m410x01&theme=radical&hide_border=true&background=0D1117&fire=DD2727&currStreakNum=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub Streak" />
 
-### **💻 Technology Stack**
-![Top Languages](https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=ak4m410x01&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&exclude_repo=github-readme-stats,ak4m410x01.github.io)
-
-### **📈 Activity Graph**
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ak4m410x01&theme=react-dark&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ak4m410x01&theme=react-dark&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" alt="Activity Graph" />
 
 </div>
 
@@ -214,13 +345,13 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 | **Engineering Aspect** | **My Approach & Focus** |
 |------------------------|-------------------------|
-| **Code Quality** | Clean Architecture, SOLID principles, and comprehensive test coverage (Unit, Integration, E2E) — writing code that the engineer reading it six months later will actually thank you for |
-| **Performance** | Profiling-driven optimisation: targeted indexing, Redis distributed caching, query refactoring, and load balancing — measured improvements, not guesswork |
-| **Security** | JWT with refresh-token rotation, RBAC, policy-based authorisation, input validation, data encryption, and XSS/CSRF/SQL injection prevention — security built in, not bolted on |
-| **Scalability** | Microservices architecture, Docker/Kubernetes containerisation, cloud-native design, and horizontal scaling strategies — systems that grow with the business without requiring rewrites |
-| **Maintainability** | Modular design, thorough inline and API documentation, structured code reviews, meaningful refactoring, and proven design patterns — because long-term upkeep is a feature, not an afterthought |
-| **Collaboration** | Agile/Scrum delivery, clear async communication, knowledge sharing, mentorship, and pair programming — because the best teams build more than the sum of their individual contributors |
-| **DevOps & Reliability** | CI/CD pipelines with automated testing gates, Infrastructure as Code, centralised logging, health checks, and production monitoring — deploying with confidence, recovering with speed |
+| **🧹 Code Quality** | Clean Architecture, SOLID principles, and comprehensive test coverage (Unit, Integration, E2E) — writing code that the engineer reading it six months later will actually thank you for |
+| **⚡ Performance** | Profiling-driven optimisation: targeted indexing, Redis distributed caching, query refactoring, and load balancing — measured improvements, not guesswork |
+| **🛡️ Security** | JWT with refresh-token rotation, RBAC, policy-based authorisation, input validation, data encryption, and XSS/CSRF/SQL injection prevention — security built in, not bolted on |
+| **📈 Scalability** | Microservices architecture, Docker/Kubernetes containerisation, cloud-native design, and horizontal scaling strategies — systems that grow with the business without requiring rewrites |
+| **🔧 Maintainability** | Modular design, thorough inline and API documentation, structured code reviews, meaningful refactoring, and proven design patterns — because long-term upkeep is a feature, not an afterthought |
+| **🤝 Collaboration** | Agile/Scrum delivery, clear async communication, knowledge sharing, mentorship, and pair programming — because the best teams build more than the sum of their individual contributors |
+| **🚦 DevOps & Reliability** | CI/CD pipelines with automated testing gates, Infrastructure as Code, centralised logging, health checks, and production monitoring — deploying with confidence, recovering with speed |
 
 ---
 
@@ -228,17 +359,34 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 I'm at my best working on problems that are genuinely hard — distributed systems under real load, enterprise platforms that need to be both secure and maintainable, APIs that other teams depend on. If you're building something like that and want an engineer who takes architecture seriously, let's talk.
 
-### **Currently Exploring**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🔭 Currently Exploring
 - **Distributed Systems Design** – Event-driven architectures, eventual consistency, and building for failure in large-scale microservices environments
 - **Advanced Performance Engineering** – High-throughput API design, query profiling at scale, and cache invalidation strategies that actually hold up in production
 - **Cloud-Native Patterns** – Container orchestration, serverless integration, GitOps workflows, and platform engineering best practices
 - **Engineering Leadership** – Architecture decision records, technical mentorship frameworks, and building engineering cultures that produce great software consistently
 
-### **Open To**
+</td>
+    <td width="50%" valign="top">
+
+### ✅ Open To
 - **Full-Time Roles** – Senior Full Stack .NET Developer, Software Engineer, Backend Engineer, Technical Lead
 - **Contract & Freelance Projects** – Enterprise application development, API architecture, performance engineering, system design consulting
 - **Technical Collaboration** – Open-source contributions, research prototypes, and meaningful side projects with serious engineers
 - **Knowledge Exchange** – Technical writing, workshop facilitation, conference talks, mentorship, and community leadership
+
+</td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="mailto:abdullah.kamal0x01@gmail.com"><img src="https://img.shields.io/badge/📬%20Email%20Me-D14836?style=for-the-badge" alt="Email Me"></a>
+  <a href="https://linkedin.com/in/ak4m410x01"><img src="https://img.shields.io/badge/💼%20Connect%20on%20LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://drive.google.com/file/d/1tCi71RwozvA6SH-KT-XtZad9-Rx9alqv/view"><img src="https://img.shields.io/badge/📄%20View%20Resume-4285F4?style=for-the-badge" alt="Resume"></a>
+</p>
 
 <p align="center">
   <i>🚀 "The best way to predict the future is to create it." – Abraham Lincoln</i>
@@ -252,5 +400,7 @@ I'm at my best working on problems that are genuinely hard — distributed syste
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f85d7f,50:0e75b6,100:0D1117&height=100&section=footer"/>
 </p>
+
+<p align="center"><sub>⭐ If you like my work, consider starring a repo or following — it genuinely helps!</sub></p>
