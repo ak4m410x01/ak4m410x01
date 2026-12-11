@@ -1,11 +1,13 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0e75b6,100:f85d7f&height=200&section=header&text=Abdullah%20Kamal&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Senior%20Software%20Engineer%20%E2%80%A2%20Full%20Stack%20.NET%20%E2%80%A2%20Systems%20Architect&descAlignY=58&descSize=18&animation=fadeIn" alt="Abdullah Kamal — Senior Software Engineer" />
+  <a href="https://ak4m410x01.vercel.app">
+    <img width="100%" src="./assets/svg/hero.svg" alt="Abdullah Kamal — Senior Software Engineer | Full Stack .NET Developer | Solutions & Systems Architect" />
+  </a>
 </p>
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="12%">
-  <h1>👋 Hey, I'm <span style="color:#f85d7f">Abdullah Kamal</span></h1>
+  <img src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="60">
+  <h2>👋 Hey, I'm <span style="color:#f85d7f">Abdullah Kamal</span></h2>
   <h3>🚀 Senior Software Engineer | Full Stack .NET Developer | Solutions & Systems Architect</h3>
 
   <a href="https://github.com/ak4m410x01">
@@ -38,7 +40,7 @@
   </sub>
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## ⚡ At a Glance
 
@@ -77,15 +79,11 @@
 
 ### 📊 Impact in Numbers
 
-<div align="center">
+<p align="center">
+  <img width="100%" src="./assets/svg/impact.svg" alt="40% less manual reporting · 25% faster DB queries · 99.9% uptime · ICPC ECPC 2022 #21 / 300+ · 1,000+ students mentored" />
+</p>
 
-| ⚡ **40%** | 🗄️ **25%** | 🛡️ **99.9%** | 🏆 **#21 / 300+** | 👨‍🏫 **1,000+** |
-|:---:|:---:|:---:|:---:|:---:|
-| less manual reporting effort (ERP dashboards) | faster DB queries (indexing + Redis) | uptime on defence-grade systems | ICPC ECPC 2022 (Top 7%) | students & juniors mentored |
-
-</div>
-
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## 🌐 Connect with Me
 
@@ -105,7 +103,7 @@
  <a href="https://codeforces.com/profile/ak4m410x01"><img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white"></a>
 </p>
 
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## 👨‍💻 About Me
 
@@ -126,9 +124,15 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 ### 🚀 My Development Philosophy
 > *"The measure of good software isn't whether it works on the day it ships — it's whether it can be understood, extended, and trusted a year later. I build with that engineer in mind: security by design, performance backed by data, and architecture that respects the people who maintain it."*
 
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## 🛠 Technical Stack
+
+<p align="center">
+  <img width="100%" src="./assets/svg/skills.svg" alt="Skill areas: Backend & .NET (Expert), Architecture & Design (Expert), Databases & Caching (Expert), Security & Identity (Advanced), Frontend & Full Stack (Advanced), DevOps & Cloud (Advanced), Testing & Quality (Advanced), Problem Solving (Expert)" />
+</p>
+
+<h4 align="center">🧰 Tools I use every day</h4>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -156,9 +160,17 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 </details>
 
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## 💼 Professional Experience
+
+<details open>
+<summary><b>🗺️ Career Journey (newest first)</b></summary>
+<br/>
+<p align="center">
+  <img width="100%" src="./assets/svg/timeline.svg" alt="Career timeline from Bachelor of Computer Science (2020) to Senior Software Engineer at National Quality Stores Foundation (2024 – present)" />
+</p>
+</details>
 
 ### 🏢 Senior Software Engineer — *National Quality Stores Foundation*
 `10/2024 – Present` · 📍 Riyadh, Saudi Arabia
@@ -192,7 +204,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 - Provided **architecture consultation** on technology stack selection and system design trade-offs, helping clients avoid costly late-stage rework
 - Maintained consistent **top-rated delivery** through clear, proactive communication and disciplined on-time, in-scope execution
 
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## 🚀 Featured Projects
 
@@ -291,7 +303,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 > 💡 **Technical Insight:** Every project follows **Clean Architecture**, ships with **comprehensive documentation**, **automated test coverage**, and **production-ready deployment configurations** — because code that can't be deployed confidently isn't finished.
 
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## 🏆 Achievements & Certifications
 
@@ -324,7 +336,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 - 🤝 **Mentor & Community Builder** — ICPC Sohag University Community `(12/2021 – 11/2022)`
   *Mentored 1,000+ students in C++, data structures, algorithms, and competitive programming — investing in the next generation of engineers with the same patience and rigour I'd want from a mentor.*
 
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## 📈 GitHub Analytics
 
@@ -339,7 +351,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 </div>
 
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## 📊 Engineering Excellence
 
@@ -353,7 +365,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 | **🤝 Collaboration** | Agile/Scrum delivery, clear async communication, knowledge sharing, mentorship, and pair programming — because the best teams build more than the sum of their individual contributors |
 | **🚦 DevOps & Reliability** | CI/CD pipelines with automated testing gates, Infrastructure as Code, centralised logging, health checks, and production monitoring — deploying with confidence, recovering with speed |
 
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## 📫 Let's Build Something Amazing!
 
@@ -392,7 +404,7 @@ I'm at my best working on problems that are genuinely hard — distributed syste
   <i>🚀 "The best way to predict the future is to create it." – Abraham Lincoln</i>
 </p>
 
----
+<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
 
 ## 🐍 Contribution Snake
 <p align="center">

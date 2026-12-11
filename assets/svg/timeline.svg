@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="970" viewBox="0 0 1200 970" role="img">
+  <style>
+  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+  .fadeUp { animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fadeIn { animation: fadeIn 1s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.4s cubic-bezier(.2,.7,.2,1) backwards; }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.6); opacity: .35; } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+  .draw { animation: draw 2.6s ease-out backwards; }
+  @keyframes draw { from { stroke-dashoffset: 868; } to { stroke-dashoffset: 0; } }
+</style>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E75B6"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F85D7F"/>
+    </linearGradient>
+<linearGradient id="vbrand" x1="0" y1="40" x2="0" y2="908" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F85D7F"/><stop offset=".5" stop-color="#0E75B6"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<g class="fadeIn"><circle cx="370.0" cy="18" r="6" fill="#F85D7F"/><text x="382.0" y="23" font-size="14" fill="#8B949E">Work</text><circle cx="444.0" cy="18" r="6" fill="#A78BFA"/><text x="456.0" y="23" font-size="14" fill="#8B949E">Education</text><circle cx="560.5" cy="18" r="6" fill="#F0B429"/><text x="572.5" y="23" font-size="14" fill="#8B949E">Community &amp; Awards</text></g>
+  <line x1="600.0" y1="40" x2="600.0" y2="908" stroke="#30363D" stroke-width="3" stroke-linecap="round"/>
+  <line class="draw" x1="600.0" y1="40" x2="600.0" y2="908" stroke="url(#vbrand)" stroke-width="3" stroke-linecap="round"
+        stroke-dasharray="868" stroke-dashoffset="0" style="--len:868"/>
+  <g class="fadeUp" style="animation-delay:0.30s">
+    <line x1="560.0" y1="70" x2="600.0" y2="70" stroke="#A78BFA" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <rect x="60.5" y="34" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="556.0" y="48" width="4" height="44" rx="2" fill="#A78BFA"/>
+    <text x="84.0" y="58" font-size="13" font-weight="700" fill="#A78BFA" class="mono">05/2026 – Present</text>
+    <text x="84.0" y="80" font-size="17" font-weight="700" fill="#E6EDF3">React Frontend Development Diploma</text>
+    <text x="84.0" y="99" font-size="13.5" fill="#8B949E">Route Academy</text>
+    <circle cx="600.0" cy="70" r="9" fill="#A78BFA" class="pulse" style="animation-delay:0.30s"/>
+    <circle cx="600.0" cy="70" r="8" fill="#0D1117" stroke="#A78BFA" stroke-width="3"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.52s">
+    <line x1="640.0" y1="162" x2="600.0" y2="162" stroke="#F85D7F" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <rect x="640.5" y="126" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="640.5" y="140" width="4" height="44" rx="2" fill="#F85D7F"/>
+    <text x="664.0" y="150" font-size="13" font-weight="700" fill="#F85D7F" class="mono">05/2025 – 10/2025</text>
+    <text x="664.0" y="172" font-size="17" font-weight="700" fill="#E6EDF3">Full Stack Developer</text>
+    <text x="664.0" y="191" font-size="13.5" fill="#8B949E">Egyptian Armed Forces — Cairo, Egypt</text>
+    <circle cx="600.0" cy="162" r="9" fill="#F85D7F" class="pulse" style="animation-delay:0.52s"/>
+    <circle cx="600.0" cy="162" r="8" fill="#0D1117" stroke="#F85D7F" stroke-width="3"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.74s">
+    <line x1="560.0" y1="254" x2="600.0" y2="254" stroke="#F85D7F" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <rect x="60.5" y="218" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="556.0" y="232" width="4" height="44" rx="2" fill="#F85D7F"/>
+    <text x="84.0" y="242" font-size="13" font-weight="700" fill="#F85D7F" class="mono">10/2024 – Present</text>
+    <text x="84.0" y="264" font-size="17" font-weight="700" fill="#E6EDF3">Senior Software Engineer</text>
+    <text x="84.0" y="283" font-size="13.5" fill="#8B949E">National Quality Stores Foundation — Riyadh</text>
+    <circle cx="600.0" cy="254" r="9" fill="#F85D7F" class="pulse" style="animation-delay:0.74s"/>
+    <circle cx="600.0" cy="254" r="8" fill="#0D1117" stroke="#F85D7F" stroke-width="3"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.96s">
+    <line x1="640.0" y1="346" x2="600.0" y2="346" stroke="#F85D7F" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <rect x="640.5" y="310" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="640.5" y="324" width="4" height="44" rx="2" fill="#F85D7F"/>
+    <text x="664.0" y="334" font-size="13" font-weight="700" fill="#F85D7F" class="mono">09/2024 – 04/2025</text>
+    <text x="664.0" y="356" font-size="17" font-weight="700" fill="#E6EDF3">.NET Developer</text>
+    <text x="664.0" y="375" font-size="13.5" fill="#8B949E">Soft Forte — Cairo, Egypt</text>
+    <circle cx="600.0" cy="346" r="9" fill="#F85D7F" class="pulse" style="animation-delay:0.96s"/>
+    <circle cx="600.0" cy="346" r="8" fill="#0D1117" stroke="#F85D7F" stroke-width="3"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:1.18s">
+    <line x1="560.0" y1="438" x2="600.0" y2="438" stroke="#F85D7F" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <rect x="60.5" y="402" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="556.0" y="416" width="4" height="44" rx="2" fill="#F85D7F"/>
+    <text x="84.0" y="426" font-size="13" font-weight="700" fill="#F85D7F" class="mono">07/2024 – Present</text>
+    <text x="84.0" y="448" font-size="17" font-weight="700" fill="#E6EDF3">Back-End Developer (Freelance)</text>
+    <text x="84.0" y="467" font-size="13.5" fill="#8B949E">Upwork — international clients</text>
+    <circle cx="600.0" cy="438" r="9" fill="#F85D7F" class="pulse" style="animation-delay:1.18s"/>
+    <circle cx="600.0" cy="438" r="8" fill="#0D1117" stroke="#F85D7F" stroke-width="3"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:1.40s">
+    <line x1="640.0" y1="530" x2="600.0" y2="530" stroke="#A78BFA" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <rect x="640.5" y="494" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="640.5" y="508" width="4" height="44" rx="2" fill="#A78BFA"/>
+    <text x="664.0" y="518" font-size="13" font-weight="700" fill="#A78BFA" class="mono">05/2024 – 11/2024</text>
+    <text x="664.0" y="540" font-size="17" font-weight="700" fill="#E6EDF3">.NET Developer Program</text>
+    <text x="664.0" y="559" font-size="13.5" fill="#8B949E">Digital Egypt Pioneers Initiative (DEPI)</text>
+    <circle cx="600.0" cy="530" r="9" fill="#A78BFA" class="pulse" style="animation-delay:1.40s"/>
+    <circle cx="600.0" cy="530" r="8" fill="#0D1117" stroke="#A78BFA" stroke-width="3"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:1.62s">
+    <line x1="560.0" y1="622" x2="600.0" y2="622" stroke="#F0B429" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <rect x="60.5" y="586" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="556.0" y="600" width="4" height="44" rx="2" fill="#F0B429"/>
+    <text x="84.0" y="610" font-size="13" font-weight="700" fill="#F0B429" class="mono">12/2022 – 11/2023</text>
+    <text x="84.0" y="632" font-size="17" font-weight="700" fill="#E6EDF3">Technical Instructor</text>
+    <text x="84.0" y="651" font-size="13.5" fill="#8B949E">ATHAR Team — Networking &amp; Linux</text>
+    <circle cx="600.0" cy="622" r="9" fill="#F0B429" class="pulse" style="animation-delay:1.62s"/>
+    <circle cx="600.0" cy="622" r="8" fill="#0D1117" stroke="#F0B429" stroke-width="3"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:1.84s">
+    <line x1="640.0" y1="714" x2="600.0" y2="714" stroke="#F0B429" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <rect x="640.5" y="678" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="640.5" y="692" width="4" height="44" rx="2" fill="#F0B429"/>
+    <text x="664.0" y="702" font-size="13" font-weight="700" fill="#F0B429" class="mono">08/2022</text>
+    <text x="664.0" y="724" font-size="17" font-weight="700" fill="#E6EDF3">ICPC ECPC 2022 — Rank #21 / 300+</text>
+    <text x="664.0" y="743" font-size="13.5" fill="#8B949E">Egyptian Collegiate Programming Contest</text>
+    <circle cx="600.0" cy="714" r="9" fill="#F0B429" class="pulse" style="animation-delay:1.84s"/>
+    <circle cx="600.0" cy="714" r="8" fill="#0D1117" stroke="#F0B429" stroke-width="3"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:2.06s">
+    <line x1="560.0" y1="806" x2="600.0" y2="806" stroke="#F0B429" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <rect x="60.5" y="770" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="556.0" y="784" width="4" height="44" rx="2" fill="#F0B429"/>
+    <text x="84.0" y="794" font-size="13" font-weight="700" fill="#F0B429" class="mono">12/2021 – 11/2022</text>
+    <text x="84.0" y="816" font-size="17" font-weight="700" fill="#E6EDF3">Mentor</text>
+    <text x="84.0" y="835" font-size="13.5" fill="#8B949E">ICPC Sohag University Community</text>
+    <circle cx="600.0" cy="806" r="9" fill="#F0B429" class="pulse" style="animation-delay:2.06s"/>
+    <circle cx="600.0" cy="806" r="8" fill="#0D1117" stroke="#F0B429" stroke-width="3"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:2.28s">
+    <line x1="640.0" y1="898" x2="600.0" y2="898" stroke="#A78BFA" stroke-opacity=".5" stroke-dasharray="4 4"/>
+    <rect x="640.5" y="862" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="640.5" y="876" width="4" height="44" rx="2" fill="#A78BFA"/>
+    <text x="664.0" y="886" font-size="13" font-weight="700" fill="#A78BFA" class="mono">10/2020 – 06/2024</text>
+    <text x="664.0" y="908" font-size="17" font-weight="700" fill="#E6EDF3">Bachelor of Computer Science</text>
+    <text x="664.0" y="927" font-size="13.5" fill="#8B949E">Faculty of Computers &amp; AI, Sohag University</text>
+    <circle cx="600.0" cy="898" r="9" fill="#A78BFA" class="pulse" style="animation-delay:2.28s"/>
+    <circle cx="600.0" cy="898" r="8" fill="#0D1117" stroke="#A78BFA" stroke-width="3"/>
+  </g>
+</svg>

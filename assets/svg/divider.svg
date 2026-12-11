@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="8" viewBox="0 0 1200 8" role="img">
+  <style>
+  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+  .fadeUp { animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fadeIn { animation: fadeIn 1s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.4s cubic-bezier(.2,.7,.2,1) backwards; }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.6); opacity: .35; } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+  .shine { animation: shine 4s ease-in-out infinite; }
+  @keyframes shine { from { transform: translateX(-360px); } to { transform: translateX(1200px); } }
+</style>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E75B6"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F85D7F"/>
+    </linearGradient>
+<linearGradient id="shineG"><stop offset="0" stop-color="#0E75B6" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#0E75B6"/><stop offset=".6" stop-color="#8B5CF6"/><stop offset=".85" stop-color="#F85D7F"/>
+      <stop offset="1" stop-color="#F85D7F" stop-opacity="0"/></linearGradient></defs>
+
+  <rect y="3" width="1200" height="2" rx="1" fill="#30363D"/>
+  <rect class="shine" y="2" width="360" height="4" rx="2" fill="url(#shineG)"/>
+
+</svg>

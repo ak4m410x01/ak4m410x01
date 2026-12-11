@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img">
+  <style>
+  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+  .fadeUp { animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fadeIn { animation: fadeIn 1s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.4s cubic-bezier(.2,.7,.2,1) backwards; }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.6); opacity: .35; } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E75B6"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F85D7F"/>
+    </linearGradient>
+</defs>
+
+  <g class="fadeUp" style="animation-delay:0.10s">
+    <rect x="0.5" y="10.5" width="589.0" height="199" rx="16" fill="#161B22" stroke="#30363D"/>
+    <rect x="0.5" y="30" width="4" height="160" rx="2" fill="#0E75B6"/>
+    <circle cx="40.0" cy="50" r="14" fill="#0E75B6" fill-opacity=".18"/>
+    <circle cx="40.0" cy="50" r="5" fill="#0E75B6"/>
+    <text x="64.0" y="57" font-size="20" font-weight="700" fill="#E6EDF3">Backend &amp; .NET</text>
+    <rect x="472.0" y="36" width="92" height="26" rx="13" fill="#0E75B6" fill-opacity=".18"/>
+    <text x="518.0" y="54" text-anchor="middle" font-size="13" font-weight="700" fill="#0E75B6">Expert</text>
+    <rect x="28.0" y="78" width="534.0" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:0.45s" x="28.0" y="78" width="507.3" height="6" rx="3" fill="#0E75B6"/>
+    <text x="28.0" y="114" font-size="14.5" fill="#8B949E">Design and ship ASP.NET Core Web APIs, MVC &amp; Minimal APIs</text>
+    <text x="28.0" y="136" font-size="14.5" fill="#8B949E">on .NET 6–10 with EF Core, Dapper, MediatR, SignalR &amp; gRPC.</text>
+    <rect x="28.0" y="158" width="31" height="26" rx="13" fill="#0E75B6" fill-opacity=".12" stroke="#0E75B6" stroke-opacity=".45"/><text x="44" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">C#</text><rect x="67.2" y="158" width="107" height="26" rx="13" fill="#0E75B6" fill-opacity=".12" stroke="#0E75B6" stroke-opacity=".45"/><text x="121" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">ASP.NET Core</text><rect x="182.39999999999998" y="158" width="69" height="26" rx="13" fill="#0E75B6" fill-opacity=".12" stroke="#0E75B6" stroke-opacity=".45"/><text x="217" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">EF Core</text><rect x="259.59999999999997" y="158" width="62" height="26" rx="13" fill="#0E75B6" fill-opacity=".12" stroke="#0E75B6" stroke-opacity=".45"/><text x="290" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Dapper</text><rect x="329.19999999999993" y="158" width="46" height="26" rx="13" fill="#0E75B6" fill-opacity=".12" stroke="#0E75B6" stroke-opacity=".45"/><text x="352" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">gRPC</text><rect x="383.5999999999999" y="158" width="77" height="26" rx="13" fill="#0E75B6" fill-opacity=".12" stroke="#0E75B6" stroke-opacity=".45"/><text x="422" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Hangfire</text>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.22s">
+    <rect x="610.5" y="10.5" width="589.0" height="199" rx="16" fill="#161B22" stroke="#30363D"/>
+    <rect x="610.5" y="30" width="4" height="160" rx="2" fill="#8B5CF6"/>
+    <circle cx="650.0" cy="50" r="14" fill="#8B5CF6" fill-opacity=".18"/>
+    <circle cx="650.0" cy="50" r="5" fill="#8B5CF6"/>
+    <text x="674.0" y="57" font-size="20" font-weight="700" fill="#E6EDF3">Architecture &amp; Design</text>
+    <rect x="1082.0" y="36" width="92" height="26" rx="13" fill="#8B5CF6" fill-opacity=".18"/>
+    <text x="1128.0" y="54" text-anchor="middle" font-size="13" font-weight="700" fill="#8B5CF6">Expert</text>
+    <rect x="638.0" y="78" width="534.0" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:0.57s" x="638.0" y="78" width="491.3" height="6" rx="3" fill="#8B5CF6"/>
+    <text x="638.0" y="114" font-size="14.5" fill="#8B949E">Structure systems with Clean Architecture, CQRS, DDD and</text>
+    <text x="638.0" y="136" font-size="14.5" fill="#8B949E">Microservices so large codebases stay coherent as they grow.</text>
+    <rect x="638.0" y="158" width="92" height="26" rx="13" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".45"/><text x="684" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Clean Arch</text><rect x="738.0" y="158" width="46" height="26" rx="13" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".45"/><text x="761" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">CQRS</text><rect x="792.4" y="158" width="39" height="26" rx="13" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".45"/><text x="812" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">DDD</text><rect x="839.1999999999999" y="158" width="115" height="26" rx="13" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".45"/><text x="897" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Microservices</text><rect x="961.9999999999999" y="158" width="54" height="26" rx="13" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".45"/><text x="989" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">SOLID</text>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.34s">
+    <rect x="0.5" y="230.5" width="589.0" height="199" rx="16" fill="#161B22" stroke="#30363D"/>
+    <rect x="0.5" y="250" width="4" height="160" rx="2" fill="#F0B429"/>
+    <circle cx="40.0" cy="270" r="14" fill="#F0B429" fill-opacity=".18"/>
+    <circle cx="40.0" cy="270" r="5" fill="#F0B429"/>
+    <text x="64.0" y="277" font-size="20" font-weight="700" fill="#E6EDF3">Databases &amp; Caching</text>
+    <rect x="472.0" y="256" width="92" height="26" rx="13" fill="#F0B429" fill-opacity=".18"/>
+    <text x="518.0" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#F0B429">Expert</text>
+    <rect x="28.0" y="298" width="534.0" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:0.69s" x="28.0" y="298" width="480.6" height="6" rx="3" fill="#F0B429"/>
+    <text x="28.0" y="334" font-size="14.5" fill="#8B949E">Model schemas, tune indexes &amp; queries, and add Redis caching</text>
+    <text x="28.0" y="356" font-size="14.5" fill="#8B949E">layers — profiling-driven, measured performance gains.</text>
+    <rect x="28.0" y="378" width="92" height="26" rx="13" fill="#F0B429" fill-opacity=".12" stroke="#F0B429" stroke-opacity=".45"/><text x="74" y="396" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">SQL Server</text><rect x="128.0" y="378" width="92" height="26" rx="13" fill="#F0B429" fill-opacity=".12" stroke="#F0B429" stroke-opacity=".45"/><text x="174" y="396" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">PostgreSQL</text><rect x="228.0" y="378" width="69" height="26" rx="13" fill="#F0B429" fill-opacity=".12" stroke="#F0B429" stroke-opacity=".45"/><text x="263" y="396" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">MongoDB</text><rect x="305.2" y="378" width="54" height="26" rx="13" fill="#F0B429" fill-opacity=".12" stroke="#F0B429" stroke-opacity=".45"/><text x="332" y="396" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Redis</text><rect x="367.2" y="378" width="54" height="26" rx="13" fill="#F0B429" fill-opacity=".12" stroke="#F0B429" stroke-opacity=".45"/><text x="394" y="396" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">MySQL</text>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.46s">
+    <rect x="610.5" y="230.5" width="589.0" height="199" rx="16" fill="#161B22" stroke="#30363D"/>
+    <rect x="610.5" y="250" width="4" height="160" rx="2" fill="#F85D7F"/>
+    <circle cx="650.0" cy="270" r="14" fill="#F85D7F" fill-opacity=".18"/>
+    <circle cx="650.0" cy="270" r="5" fill="#F85D7F"/>
+    <text x="674.0" y="277" font-size="20" font-weight="700" fill="#E6EDF3">Security &amp; Identity</text>
+    <rect x="1082.0" y="256" width="92" height="26" rx="13" fill="#F85D7F" fill-opacity=".18"/>
+    <text x="1128.0" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#F85D7F">Advanced</text>
+    <rect x="638.0" y="298" width="534.0" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:0.81s" x="638.0" y="298" width="469.9" height="6" rx="3" fill="#F85D7F"/>
+    <text x="638.0" y="334" font-size="14.5" fill="#8B949E">Build auth into the architecture: JWT + refresh-token rotation,</text>
+    <text x="638.0" y="356" font-size="14.5" fill="#8B949E">OAuth 2.0 / OIDC, RBAC, policy-based authorisation and OTP/2FA.</text>
+    <rect x="638.0" y="378" width="39" height="26" rx="13" fill="#F85D7F" fill-opacity=".12" stroke="#F85D7F" stroke-opacity=".45"/><text x="657" y="396" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">JWT</text><rect x="684.8" y="378" width="84" height="26" rx="13" fill="#F85D7F" fill-opacity=".12" stroke="#F85D7F" stroke-opacity=".45"/><text x="727" y="396" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">OAuth 2.0</text><rect x="777.1999999999999" y="378" width="46" height="26" rx="13" fill="#F85D7F" fill-opacity=".12" stroke="#F85D7F" stroke-opacity=".45"/><text x="800" y="396" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">OIDC</text><rect x="831.5999999999999" y="378" width="46" height="26" rx="13" fill="#F85D7F" fill-opacity=".12" stroke="#F85D7F" stroke-opacity=".45"/><text x="855" y="396" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">RBAC</text><rect x="885.9999999999999" y="378" width="77" height="26" rx="13" fill="#F85D7F" fill-opacity=".12" stroke="#F85D7F" stroke-opacity=".45"/><text x="924" y="396" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Identity</text>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.58s">
+    <rect x="0.5" y="450.5" width="589.0" height="199" rx="16" fill="#161B22" stroke="#30363D"/>
+    <rect x="0.5" y="470" width="4" height="160" rx="2" fill="#38BDF8"/>
+    <circle cx="40.0" cy="490" r="14" fill="#38BDF8" fill-opacity=".18"/>
+    <circle cx="40.0" cy="490" r="5" fill="#38BDF8"/>
+    <text x="64.0" y="497" font-size="20" font-weight="700" fill="#E6EDF3">Frontend &amp; Full Stack</text>
+    <rect x="472.0" y="476" width="92" height="26" rx="13" fill="#38BDF8" fill-opacity=".18"/>
+    <text x="518.0" y="494" text-anchor="middle" font-size="13" font-weight="700" fill="#38BDF8">Advanced</text>
+    <rect x="28.0" y="518" width="534.0" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:0.93s" x="28.0" y="518" width="437.9" height="6" rx="3" fill="#38BDF8"/>
+    <text x="28.0" y="554" font-size="14.5" fill="#8B949E">Deliver responsive, accessible UIs with React, Next.js and</text>
+    <text x="28.0" y="576" font-size="14.5" fill="#8B949E">TypeScript — plus Razor Pages &amp; Blazor on the .NET side.</text>
+    <rect x="28.0" y="598" width="54" height="26" rx="13" fill="#38BDF8" fill-opacity=".12" stroke="#38BDF8" stroke-opacity=".45"/><text x="55" y="616" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">React</text><rect x="90.0" y="598" width="69" height="26" rx="13" fill="#38BDF8" fill-opacity=".12" stroke="#38BDF8" stroke-opacity=".45"/><text x="125" y="616" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Next.js</text><rect x="167.2" y="598" width="92" height="26" rx="13" fill="#38BDF8" fill-opacity=".12" stroke="#38BDF8" stroke-opacity=".45"/><text x="213" y="616" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">TypeScript</text><rect x="267.2" y="598" width="77" height="26" rx="13" fill="#38BDF8" fill-opacity=".12" stroke="#38BDF8" stroke-opacity=".45"/><text x="306" y="616" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Tailwind</text><rect x="352.0" y="598" width="62" height="26" rx="13" fill="#38BDF8" fill-opacity=".12" stroke="#38BDF8" stroke-opacity=".45"/><text x="383" y="616" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Blazor</text>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.70s">
+    <rect x="610.5" y="450.5" width="589.0" height="199" rx="16" fill="#161B22" stroke="#30363D"/>
+    <rect x="610.5" y="470" width="4" height="160" rx="2" fill="#3FB950"/>
+    <circle cx="650.0" cy="490" r="14" fill="#3FB950" fill-opacity=".18"/>
+    <circle cx="650.0" cy="490" r="5" fill="#3FB950"/>
+    <text x="674.0" y="497" font-size="20" font-weight="700" fill="#E6EDF3">DevOps &amp; Cloud</text>
+    <rect x="1082.0" y="476" width="92" height="26" rx="13" fill="#3FB950" fill-opacity=".18"/>
+    <text x="1128.0" y="494" text-anchor="middle" font-size="13" font-weight="700" fill="#3FB950">Advanced</text>
+    <rect x="638.0" y="518" width="534.0" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:1.05s" x="638.0" y="518" width="437.9" height="6" rx="3" fill="#3FB950"/>
+    <text x="638.0" y="554" font-size="14.5" fill="#8B949E">Containerise and ship with Docker &amp; Kubernetes, automate CI/CD</text>
+    <text x="638.0" y="576" font-size="14.5" fill="#8B949E">with GitHub Actions &amp; Jenkins, run on Azure, AWS and NGINX.</text>
+    <rect x="638.0" y="598" width="62" height="26" rx="13" fill="#3FB950" fill-opacity=".12" stroke="#3FB950" stroke-opacity=".45"/><text x="669" y="616" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Docker</text><rect x="707.6" y="598" width="92" height="26" rx="13" fill="#3FB950" fill-opacity=".12" stroke="#3FB950" stroke-opacity=".45"/><text x="754" y="616" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Kubernetes</text><rect x="807.6" y="598" width="54" height="26" rx="13" fill="#3FB950" fill-opacity=".12" stroke="#3FB950" stroke-opacity=".45"/><text x="835" y="616" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Azure</text><rect x="869.6" y="598" width="39" height="26" rx="13" fill="#3FB950" fill-opacity=".12" stroke="#3FB950" stroke-opacity=".45"/><text x="889" y="616" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">AWS</text><rect x="916.4" y="598" width="122" height="26" rx="13" fill="#3FB950" fill-opacity=".12" stroke="#3FB950" stroke-opacity=".45"/><text x="978" y="616" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">GitHub Actions</text>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.82s">
+    <rect x="0.5" y="670.5" width="589.0" height="199" rx="16" fill="#161B22" stroke="#30363D"/>
+    <rect x="0.5" y="690" width="4" height="160" rx="2" fill="#FB923C"/>
+    <circle cx="40.0" cy="710" r="14" fill="#FB923C" fill-opacity=".18"/>
+    <circle cx="40.0" cy="710" r="5" fill="#FB923C"/>
+    <text x="64.0" y="717" font-size="20" font-weight="700" fill="#E6EDF3">Testing &amp; Quality</text>
+    <rect x="472.0" y="696" width="92" height="26" rx="13" fill="#FB923C" fill-opacity=".18"/>
+    <text x="518.0" y="714" text-anchor="middle" font-size="13" font-weight="700" fill="#FB923C">Advanced</text>
+    <rect x="28.0" y="738" width="534.0" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:1.17s" x="28.0" y="738" width="453.9" height="6" rx="3" fill="#FB923C"/>
+    <text x="28.0" y="774" font-size="14.5" fill="#8B949E">Keep releases safe with xUnit / NUnit / Moq, TDD, structured</text>
+    <text x="28.0" y="796" font-size="14.5" fill="#8B949E">code reviews, Serilog + Seq logging and health checks.</text>
+    <rect x="28.0" y="818" width="54" height="26" rx="13" fill="#FB923C" fill-opacity=".12" stroke="#FB923C" stroke-opacity=".45"/><text x="55" y="836" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">xUnit</text><rect x="90.0" y="818" width="39" height="26" rx="13" fill="#FB923C" fill-opacity=".12" stroke="#FB923C" stroke-opacity=".45"/><text x="109" y="836" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Moq</text><rect x="136.8" y="818" width="39" height="26" rx="13" fill="#FB923C" fill-opacity=".12" stroke="#FB923C" stroke-opacity=".45"/><text x="156" y="836" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">TDD</text><rect x="183.60000000000002" y="818" width="69" height="26" rx="13" fill="#FB923C" fill-opacity=".12" stroke="#FB923C" stroke-opacity=".45"/><text x="218" y="836" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Serilog</text><rect x="260.8" y="818" width="39" height="26" rx="13" fill="#FB923C" fill-opacity=".12" stroke="#FB923C" stroke-opacity=".45"/><text x="280" y="836" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Seq</text>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.94s">
+    <rect x="610.5" y="670.5" width="589.0" height="199" rx="16" fill="#161B22" stroke="#30363D"/>
+    <rect x="610.5" y="690" width="4" height="160" rx="2" fill="#A78BFA"/>
+    <circle cx="650.0" cy="710" r="14" fill="#A78BFA" fill-opacity=".18"/>
+    <circle cx="650.0" cy="710" r="5" fill="#A78BFA"/>
+    <text x="674.0" y="717" font-size="20" font-weight="700" fill="#E6EDF3">Problem Solving</text>
+    <rect x="1082.0" y="696" width="92" height="26" rx="13" fill="#A78BFA" fill-opacity=".18"/>
+    <text x="1128.0" y="714" text-anchor="middle" font-size="13" font-weight="700" fill="#A78BFA">Expert</text>
+    <rect x="638.0" y="738" width="534.0" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:1.29s" x="638.0" y="738" width="496.6" height="6" rx="3" fill="#A78BFA"/>
+    <text x="638.0" y="774" font-size="14.5" fill="#8B949E">ICPC ECPC 2022 rank #21 / 300+. Active on Codeforces &amp; LeetCode;</text>
+    <text x="638.0" y="796" font-size="14.5" fill="#8B949E">algorithmic thinking applied to every system-design decision.</text>
+    <rect x="638.0" y="818" width="92" height="26" rx="13" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/><text x="684" y="836" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Algorithms</text><rect x="738.0" y="818" width="130" height="26" rx="13" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/><text x="803" y="836" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">Data Structures</text><rect x="876.0" y="818" width="39" height="26" rx="13" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/><text x="895" y="836" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">C++</text><rect x="922.8" y="818" width="46" height="26" rx="13" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/><text x="946" y="836" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E6EDF3">ICPC</text>
+  </g>
+</svg>
