@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img">
+  <style>
+  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Tahoma, 'Noto Sans Arabic', 'Geeza Pro', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+  .fadeUp { animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fadeIn { animation: fadeIn 1s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.4s cubic-bezier(.2,.7,.2,1) backwards; }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.6); opacity: .35; } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0969DA"/><stop offset=".5" stop-color="#8250DF"/><stop offset="1" stop-color="#CF2E5C"/>
+    </linearGradient>
+  </defs>
+
+  <g class="fadeUp" style="animation-delay:0.15s">
+    <rect x="0.5" y="10.5" width="226.2" height="169" rx="14" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <rect x="24.0" y="10.5" width="179.2" height="3" rx="1.5" fill="#0969DA"/>
+    <text x="113.6" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#0969DA" direction="ltr">40%</text>
+    <text x="113.6" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#1F2328">less manual reporting</text>
+    <text x="113.6" y="134" text-anchor="middle" font-size="13" fill="#59636E">ERP dashboards</text>
+    <rect x="24.0" y="152" width="179.2" height="6" rx="3" fill="#D0D7DE"/>
+    <rect class="grow" style="animation-delay:0.55s" x="24.0" y="152" width="71.7" height="6" rx="3" fill="#0969DA"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.30s">
+    <rect x="243.7" y="10.5" width="226.2" height="169" rx="14" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <rect x="267.2" y="10.5" width="179.2" height="3" rx="1.5" fill="#8250DF"/>
+    <text x="356.79999999999995" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#8250DF" direction="ltr">25%</text>
+    <text x="356.79999999999995" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#1F2328">faster DB queries</text>
+    <text x="356.79999999999995" y="134" text-anchor="middle" font-size="13" fill="#59636E">indexing + Redis</text>
+    <rect x="267.2" y="152" width="179.2" height="6" rx="3" fill="#D0D7DE"/>
+    <rect class="grow" style="animation-delay:0.70s" x="267.2" y="152" width="44.8" height="6" rx="3" fill="#8250DF"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.45s">
+    <rect x="486.9" y="10.5" width="226.2" height="169" rx="14" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <rect x="510.4" y="10.5" width="179.2" height="3" rx="1.5" fill="#1A7F37"/>
+    <text x="600.0" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#1A7F37" direction="ltr">99.9%</text>
+    <text x="600.0" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#1F2328">uptime</text>
+    <text x="600.0" y="134" text-anchor="middle" font-size="13" fill="#59636E">defence-grade systems</text>
+    <rect x="510.4" y="152" width="179.2" height="6" rx="3" fill="#D0D7DE"/>
+    <rect class="grow" style="animation-delay:0.85s" x="510.4" y="152" width="179.0" height="6" rx="3" fill="#1A7F37"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.60s">
+    <rect x="730.0999999999999" y="10.5" width="226.2" height="169" rx="14" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <rect x="753.5999999999999" y="10.5" width="179.2" height="3" rx="1.5" fill="#9A6700"/>
+    <text x="843.1999999999999" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#9A6700" direction="ltr">#21</text>
+    <text x="843.1999999999999" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#1F2328">of 300+ teams</text>
+    <text x="843.1999999999999" y="134" text-anchor="middle" font-size="13" fill="#59636E">ICPC ECPC 2022</text>
+    <rect x="753.5999999999999" y="152" width="179.2" height="6" rx="3" fill="#D0D7DE"/>
+    <rect class="grow" style="animation-delay:1.00s" x="753.5999999999999" y="152" width="166.7" height="6" rx="3" fill="#9A6700"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.75s">
+    <rect x="973.3" y="10.5" width="226.2" height="169" rx="14" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <rect x="996.8" y="10.5" width="179.2" height="3" rx="1.5" fill="#CF2E5C"/>
+    <text x="1086.3999999999999" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#CF2E5C" direction="ltr">1,000+</text>
+    <text x="1086.3999999999999" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#1F2328">students mentored</text>
+    <text x="1086.3999999999999" y="134" text-anchor="middle" font-size="13" fill="#59636E">ICPC Sohag community</text>
+    <rect x="996.8" y="152" width="179.2" height="6" rx="3" fill="#D0D7DE"/>
+    <rect class="grow" style="animation-delay:1.15s" x="996.8" y="152" width="179.2" height="6" rx="3" fill="#CF2E5C"/>
+  </g>
+</svg>

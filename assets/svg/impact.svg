@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img">
   <style>
-  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Tahoma, 'Noto Sans Arabic', 'Geeza Pro', Helvetica, Arial, sans-serif; }
   .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
   .fadeUp { animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) backwards; }
   .fadeIn { animation: fadeIn 1s ease-out backwards; }
@@ -16,23 +16,23 @@
 </style>
   <defs>
     <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0E75B6"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F85D7F"/>
+      <stop offset="0" stop-color="#3B82F6"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F85D7F"/>
     </linearGradient>
-</defs>
+  </defs>
 
   <g class="fadeUp" style="animation-delay:0.15s">
     <rect x="0.5" y="10.5" width="226.2" height="169" rx="14" fill="#161B22" stroke="#30363D"/>
-    <rect x="24.0" y="10.5" width="179.2" height="3" rx="1.5" fill="#0E75B6"/>
-    <text x="113.6" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#0E75B6">40%</text>
+    <rect x="24.0" y="10.5" width="179.2" height="3" rx="1.5" fill="#3B82F6"/>
+    <text x="113.6" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#3B82F6" direction="ltr">40%</text>
     <text x="113.6" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#E6EDF3">less manual reporting</text>
     <text x="113.6" y="134" text-anchor="middle" font-size="13" fill="#8B949E">ERP dashboards</text>
     <rect x="24.0" y="152" width="179.2" height="6" rx="3" fill="#30363D"/>
-    <rect class="grow" style="animation-delay:0.55s" x="24.0" y="152" width="71.7" height="6" rx="3" fill="#0E75B6"/>
+    <rect class="grow" style="animation-delay:0.55s" x="24.0" y="152" width="71.7" height="6" rx="3" fill="#3B82F6"/>
   </g>
   <g class="fadeUp" style="animation-delay:0.30s">
     <rect x="243.7" y="10.5" width="226.2" height="169" rx="14" fill="#161B22" stroke="#30363D"/>
     <rect x="267.2" y="10.5" width="179.2" height="3" rx="1.5" fill="#8B5CF6"/>
-    <text x="356.79999999999995" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#8B5CF6">25%</text>
+    <text x="356.79999999999995" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#8B5CF6" direction="ltr">25%</text>
     <text x="356.79999999999995" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#E6EDF3">faster DB queries</text>
     <text x="356.79999999999995" y="134" text-anchor="middle" font-size="13" fill="#8B949E">indexing + Redis</text>
     <rect x="267.2" y="152" width="179.2" height="6" rx="3" fill="#30363D"/>
@@ -41,7 +41,7 @@
   <g class="fadeUp" style="animation-delay:0.45s">
     <rect x="486.9" y="10.5" width="226.2" height="169" rx="14" fill="#161B22" stroke="#30363D"/>
     <rect x="510.4" y="10.5" width="179.2" height="3" rx="1.5" fill="#3FB950"/>
-    <text x="600.0" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#3FB950">99.9%</text>
+    <text x="600.0" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#3FB950" direction="ltr">99.9%</text>
     <text x="600.0" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#E6EDF3">uptime</text>
     <text x="600.0" y="134" text-anchor="middle" font-size="13" fill="#8B949E">defence-grade systems</text>
     <rect x="510.4" y="152" width="179.2" height="6" rx="3" fill="#30363D"/>
@@ -50,7 +50,7 @@
   <g class="fadeUp" style="animation-delay:0.60s">
     <rect x="730.0999999999999" y="10.5" width="226.2" height="169" rx="14" fill="#161B22" stroke="#30363D"/>
     <rect x="753.5999999999999" y="10.5" width="179.2" height="3" rx="1.5" fill="#F0B429"/>
-    <text x="843.1999999999999" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#F0B429">#21</text>
+    <text x="843.1999999999999" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#F0B429" direction="ltr">#21</text>
     <text x="843.1999999999999" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#E6EDF3">of 300+ teams</text>
     <text x="843.1999999999999" y="134" text-anchor="middle" font-size="13" fill="#8B949E">ICPC ECPC 2022</text>
     <rect x="753.5999999999999" y="152" width="179.2" height="6" rx="3" fill="#30363D"/>
@@ -59,7 +59,7 @@
   <g class="fadeUp" style="animation-delay:0.75s">
     <rect x="973.3" y="10.5" width="226.2" height="169" rx="14" fill="#161B22" stroke="#30363D"/>
     <rect x="996.8" y="10.5" width="179.2" height="3" rx="1.5" fill="#F85D7F"/>
-    <text x="1086.3999999999999" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#F85D7F">1,000+</text>
+    <text x="1086.3999999999999" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#F85D7F" direction="ltr">1,000+</text>
     <text x="1086.3999999999999" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#E6EDF3">students mentored</text>
     <text x="1086.3999999999999" y="134" text-anchor="middle" font-size="13" fill="#8B949E">ICPC Sohag community</text>
     <rect x="996.8" y="152" width="179.2" height="6" rx="3" fill="#30363D"/>

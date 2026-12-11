@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&family=Inter:wght@500;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+body{font-family:Inter,sans-serif;background:#0a0d14;color:#e8ebf3;position:relative}
+.b{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+.b1{width:520px;height:520px;background:#3b82f6;top:-200px;left:-120px}.b2{width:520px;height:520px;background:#f85d7f;bottom:-260px;right:-120px}.b3{width:380px;height:380px;background:#8b5cf6;top:120px;left:520px;opacity:.35}
+.grid{position:absolute;inset:0;opacity:.06;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px}
+.c{position:absolute;inset:0;padding:70px 80px;display:flex;flex-direction:column;justify-content:center}
+.badge{display:inline-flex;align-self:flex-start;align-items:center;gap:10px;padding:8px 18px;border-radius:99px;color:#22c55e;border:1px solid #22c55e88;background:#22c55e1c;font-weight:700;font-size:22px}
+.badge i{width:12px;height:12px;border-radius:50%;background:#22c55e}
+h1{margin:26px 0 8px;font-size:92px;font-weight:800;line-height:1.05;background:linear-gradient(110deg,#60a5fa,#a78bfa 50%,#f85d7f);-webkit-background-clip:text;color:transparent}
+h2{margin:0;font-size:36px;font-weight:700}
+p{margin:22px 0 0;font-family:'JetBrains Mono',monospace;font-size:24px;color:#9aa3b8}
+.tags{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.tags span{direction:ltr;unicode-bidi:isolate;padding:10px 18px;border-radius:14px;background:#ffffff10;border:1px solid #ffffff22;font-size:22px;font-weight:600}
+.logo{position:absolute;top:60px;right:80px;width:96px;height:96px;border-radius:26px;display:grid;place-items:center;background:linear-gradient(135deg,#3b82f6,#8b5cf6,#f85d7f);font-size:40px;font-weight:800;color:#fff}
+[dir=rtl] body,[dir=rtl] .c{font-family:Cairo,sans-serif}[dir=rtl] .logo{right:auto;left:80px}[dir=rtl] .badge{align-self:flex-start}
+[dir=rtl] h1{font-size:96px;line-height:1.3}[dir=rtl] p{font-family:Cairo,sans-serif}
+</style></head><body>
+<div class="b b1"></div><div class="b b2"></div><div class="b b3"></div><div class="grid"></div>
+<div class="logo">AK</div>
+<div class="c" id="c"></div>
+<script>
+const ar=location.hash==="#ar";
+if(ar)document.documentElement.dir="rtl";
+document.getElementById("c").innerHTML=ar?
+`<span class="badge"><i></i>متاح لفرص عمل جديدة</span><h1>عبدالله كمال</h1><h2>مهندس برمجيات أول · Full Stack ‎.NET و React</h2><p>أنظمة آمنة وقابلة للتوسع — من قاعدة البيانات إلى الواجهة</p><div class="tags"><span>C# / .NET</span><span>ASP.NET Core</span><span>React</span><span>Clean Architecture</span><span>Azure</span></div>`:
+`<span class="badge"><i></i>Open to Opportunities</span><h1>Abdullah Kamal</h1><h2>Senior Software Engineer · Full Stack .NET &amp; React</h2><p>// secure, scalable systems — from database to UI</p><div class="tags"><span>C# / .NET</span><span>ASP.NET Core</span><span>React</span><span>Clean Architecture</span><span>Azure</span></div>`;
+</script></body></html>

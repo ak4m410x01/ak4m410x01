@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ak4m410x01.vercel.app/sitemap.xml

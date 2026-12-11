@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img">
+  <style>
+  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Tahoma, 'Noto Sans Arabic', 'Geeza Pro', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+  .fadeUp { animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fadeIn { animation: fadeIn 1s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: right center; animation: grow 1.4s cubic-bezier(.2,.7,.2,1) backwards; }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.6); opacity: .35; } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0969DA"/><stop offset=".5" stop-color="#8250DF"/><stop offset="1" stop-color="#CF2E5C"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="340" rx="18"/></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1F2328" stroke-opacity="0.06"/>
+    </pattern>
+    <radialGradient id="orbBlue"><stop offset="0" stop-color="#0969DA" stop-opacity="0.18"/><stop offset="1" stop-color="#0969DA" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbPink"><stop offset="0" stop-color="#CF2E5C" stop-opacity="0.14"/><stop offset="1" stop-color="#CF2E5C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbPurple"><stop offset="0" stop-color="#8250DF" stop-opacity="0.14"/><stop offset="1" stop-color="#8250DF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="brandShift" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0969DA"><animate attributeName="stop-color" values="#0969DA;#CF2E5C;#8250DF;#0969DA" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset=".5" stop-color="#8250DF"><animate attributeName="stop-color" values="#8250DF;#0969DA;#CF2E5C;#8250DF" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#CF2E5C"><animate attributeName="stop-color" values="#CF2E5C;#8250DF;#0969DA;#CF2E5C" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="#FFFFFF"/>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <circle cx="220" cy="60" r="180" fill="url(#orbBlue)" class="float"/>
+    <circle cx="1000" cy="300" r="220" fill="url(#orbPink)" class="float" style="animation-delay:-3s"/>
+    <circle cx="640" cy="-40" r="160" fill="url(#orbPurple)" class="float" style="animation-delay:-1.5s"/>
+    <text class="mono float" x="90" y="80" font-size="28" fill="#1F2328" opacity="0.12" style="animation-delay:-0s">&lt;/&gt;</text>
+    <text class="mono float" x="1080" y="70" font-size="30" fill="#1F2328" opacity="0.12" style="animation-delay:-1.5s">{ }</text>
+    <text class="mono float" x="1010" y="270" font-size="24" fill="#1F2328" opacity="0.12" style="animation-delay:-0.8s">C#</text>
+    <text class="mono float" x="150" y="280" font-size="22" fill="#1F2328" opacity="0.12" style="animation-delay:-2.2s">.NET</text>
+    <text class="mono float" x="980" y="160" font-size="26" fill="#1F2328" opacity="0.12" style="animation-delay:-3s">λ</text>
+    <text class="mono float" x="230" y="150" font-size="22" fill="#1F2328" opacity="0.12" style="animation-delay:-1.1s">=&gt;</text>
+    <text class="mono float" x="1110" y="200" font-size="18" fill="#1F2328" opacity="0.12" style="animation-delay:-2.6s">SQL</text>
+    <text class="mono float" x="60" y="190" font-size="18" fill="#1F2328" opacity="0.12" style="animation-delay:-3.4s">API</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="339" rx="18" fill="none" stroke="url(#brand)" stroke-opacity=".6"/>
+  <g class="fadeUp" style="animation-delay:.1s">
+    <rect x="495.0" y="38" width="210" height="30" rx="15" fill="#1A7F37" fill-opacity=".12" stroke="#1A7F37" stroke-opacity=".6"/>
+    <circle cx="683.0" cy="53" r="5" fill="#1A7F37" class="pulse"/>
+    <circle cx="683.0" cy="53" r="5" fill="#1A7F37"/>
+    <text x="590.0" y="58" text-anchor="middle" font-size="14" font-weight="600" fill="#1A7F37">متاح لفرص عمل جديدة</text>
+  </g>
+  <text class="fadeUp" style="animation-delay:.3s" x="600.0" y="138" text-anchor="middle" font-size="68" font-weight="800" fill="url(#brandShift)" letter-spacing="0">عبدالله كمال</text>
+  <text class="fadeUp" direction="rtl" style="animation-delay:.6s" x="600.0" y="182" text-anchor="middle" font-size="24" font-weight="600" fill="#1F2328">مهندس برمجيات أول  ·  مطوّر Full Stack .NET  ·  مهندس أنظمة</text>
+  <text class="fadeUp" direction="rtl" style="animation-delay:.9s" x="600.0" y="212" text-anchor="middle" font-size="15" fill="#59636E">أبني أنظمة آمنة وقابلة للتوسع وجاهزة للإنتاج — من قاعدة البيانات إلى الواجهة</text>
+  <g class="fadeUp" style="animation-delay:1.2s"><rect x="259.0" y="232" width="260" height="36" rx="18" fill="#CF2E5C" fill-opacity="0.1" stroke="#CF2E5C" stroke-opacity=".7"/><text x="389.0" y="256" text-anchor="middle" font-size="15" font-weight="600" fill="#1F2328">Clean Architecture • CQRS</text></g><g class="fadeUp" style="animation-delay:1.3499999999999999s"><rect x="535.0" y="232" width="220" height="36" rx="18" fill="#8250DF" fill-opacity="0.1" stroke="#8250DF" stroke-opacity=".7"/><text x="645.0" y="256" text-anchor="middle" font-size="15" font-weight="600" fill="#1F2328">.NET • React • Cloud</text></g><g class="fadeUp" style="animation-delay:1.5s"><rect x="771.0" y="232" width="170" height="36" rx="18" fill="#0969DA" fill-opacity="0.1" stroke="#0969DA" stroke-opacity=".7"/><text x="856.0" y="256" text-anchor="middle" font-size="15" font-weight="600" fill="#1F2328">خبرة +3 سنوات</text></g>
+  <text class="fadeIn" direction="rtl" style="animation-delay:1.8s" x="600.0" y="306" text-anchor="middle" font-size="14" fill="#59636E">📍 القاهرة، مصر   ·   💼 مؤسسة المتاجر الوطنية للجودة   ·   🏆 ICPC ECPC 2022 المركز 21 من أكثر من 300</text>
+
+</svg>

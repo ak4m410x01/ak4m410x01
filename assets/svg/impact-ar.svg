@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img">
+  <style>
+  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Tahoma, 'Noto Sans Arabic', 'Geeza Pro', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+  .fadeUp { animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fadeIn { animation: fadeIn 1s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: right center; animation: grow 1.4s cubic-bezier(.2,.7,.2,1) backwards; }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.6); opacity: .35; } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F85D7F"/>
+    </linearGradient>
+  </defs>
+
+  <g class="fadeUp" style="animation-delay:0.15s">
+    <rect x="973.3" y="10.5" width="226.2" height="169" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="996.8" y="10.5" width="179.2" height="3" rx="1.5" fill="#3B82F6"/>
+    <text x="1086.3999999999999" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#3B82F6" direction="ltr">40%</text>
+    <text x="1086.3999999999999" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#E6EDF3" direction="rtl">تقليل التقارير اليدوية</text>
+    <text x="1086.3999999999999" y="134" text-anchor="middle" font-size="13" fill="#8B949E" direction="rtl">لوحات ERP</text>
+    <rect x="996.8" y="152" width="179.2" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:0.55s" x="1104.32" y="152" width="71.7" height="6" rx="3" fill="#3B82F6"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.30s">
+    <rect x="730.0999999999999" y="10.5" width="226.2" height="169" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="753.5999999999999" y="10.5" width="179.2" height="3" rx="1.5" fill="#8B5CF6"/>
+    <text x="843.1999999999999" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#8B5CF6" direction="ltr">25%</text>
+    <text x="843.1999999999999" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#E6EDF3" direction="rtl">تسريع الاستعلامات</text>
+    <text x="843.1999999999999" y="134" text-anchor="middle" font-size="13" fill="#8B949E" direction="rtl">الفهرسة + Redis</text>
+    <rect x="753.5999999999999" y="152" width="179.2" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:0.70s" x="887.9999999999999" y="152" width="44.8" height="6" rx="3" fill="#8B5CF6"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.45s">
+    <rect x="486.90000000000003" y="10.5" width="226.2" height="169" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="510.40000000000003" y="10.5" width="179.2" height="3" rx="1.5" fill="#3FB950"/>
+    <text x="600.0" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#3FB950" direction="ltr">99.9%</text>
+    <text x="600.0" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#E6EDF3" direction="rtl">نسبة التشغيل</text>
+    <text x="600.0" y="134" text-anchor="middle" font-size="13" fill="#8B949E" direction="rtl">أنظمة بمعايير دفاعية</text>
+    <rect x="510.40000000000003" y="152" width="179.2" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:0.85s" x="510.5792" y="152" width="179.0" height="6" rx="3" fill="#3FB950"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.60s">
+    <rect x="243.7000000000001" y="10.5" width="226.2" height="169" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="267.2000000000001" y="10.5" width="179.2" height="3" rx="1.5" fill="#F0B429"/>
+    <text x="356.80000000000007" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#F0B429" direction="ltr">#21</text>
+    <text x="356.80000000000007" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#E6EDF3" direction="rtl">من بين أكثر من 300 فريق</text>
+    <text x="356.80000000000007" y="134" text-anchor="middle" font-size="13" fill="#8B949E" direction="rtl">ICPC ECPC 2022</text>
+    <rect x="267.2000000000001" y="152" width="179.2" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:1.00s" x="279.7440000000001" y="152" width="166.7" height="6" rx="3" fill="#F0B429"/>
+  </g>
+  <g class="fadeUp" style="animation-delay:0.75s">
+    <rect x="0.5000000000000568" y="10.5" width="226.2" height="169" rx="14" fill="#161B22" stroke="#30363D"/>
+    <rect x="24.000000000000057" y="10.5" width="179.2" height="3" rx="1.5" fill="#F85D7F"/>
+    <text x="113.60000000000005" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#F85D7F" direction="ltr">1,000+</text>
+    <text x="113.60000000000005" y="112" text-anchor="middle" font-size="16" font-weight="600" fill="#E6EDF3" direction="rtl">طالب تم إرشادهم</text>
+    <text x="113.60000000000005" y="134" text-anchor="middle" font-size="13" fill="#8B949E" direction="rtl">مجتمع ICPC سوهاج</text>
+    <rect x="24.000000000000057" y="152" width="179.2" height="6" rx="3" fill="#30363D"/>
+    <rect class="grow" style="animation-delay:1.15s" x="24.000000000000057" y="152" width="179.2" height="6" rx="3" fill="#F85D7F"/>
+  </g>
+</svg>

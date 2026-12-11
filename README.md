@@ -1,7 +1,11 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
+  <b>🌐 English</b> &nbsp;|&nbsp; <a href="./README.ar.md">العربية</a> &nbsp;·&nbsp; <a href="https://ak4m410x01.vercel.app"><b>✨ Interactive portfolio (light/dark · EN/AR)</b></a>
+</p>
+
+<p align="center">
   <a href="https://ak4m410x01.vercel.app">
-    <img width="100%" src="./assets/svg/hero.svg" alt="Abdullah Kamal — Senior Software Engineer | Full Stack .NET Developer | Solutions & Systems Architect" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/hero.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/hero-light.svg"><img width="100%"  alt="Abdullah Kamal — Senior Software Engineer | Full Stack .NET Developer | Solutions & Systems Architect" src="./assets/svg/hero.svg" /></picture>
   </a>
 </p>
 
@@ -40,7 +44,7 @@
   </sub>
 </div>
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## ⚡ At a Glance
 
@@ -80,10 +84,10 @@
 ### 📊 Impact in Numbers
 
 <p align="center">
-  <img width="100%" src="./assets/svg/impact.svg" alt="40% less manual reporting · 25% faster DB queries · 99.9% uptime · ICPC ECPC 2022 #21 / 300+ · 1,000+ students mentored" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/impact.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/impact-light.svg"><img width="100%"  alt="40% less manual reporting · 25% faster DB queries · 99.9% uptime · ICPC ECPC 2022 #21 / 300+ · 1,000+ students mentored" src="./assets/svg/impact.svg" /></picture>
 </p>
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## 🌐 Connect with Me
 
@@ -103,7 +107,7 @@
  <a href="https://codeforces.com/profile/ak4m410x01"><img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white"></a>
 </p>
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## 👨‍💻 About Me
 
@@ -124,12 +128,12 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 ### 🚀 My Development Philosophy
 > *"The measure of good software isn't whether it works on the day it ships — it's whether it can be understood, extended, and trusted a year later. I build with that engineer in mind: security by design, performance backed by data, and architecture that respects the people who maintain it."*
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## 🛠 Technical Stack
 
 <p align="center">
-  <img width="100%" src="./assets/svg/skills.svg" alt="Skill areas: Backend & .NET (Expert), Architecture & Design (Expert), Databases & Caching (Expert), Security & Identity (Advanced), Frontend & Full Stack (Advanced), DevOps & Cloud (Advanced), Testing & Quality (Advanced), Problem Solving (Expert)" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/skills.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/skills-light.svg"><img width="100%"  alt="Skill areas: Backend & .NET (Expert), Architecture & Design (Expert), Databases & Caching (Expert), Security & Identity (Advanced), Frontend & Full Stack (Advanced), DevOps & Cloud (Advanced), Testing & Quality (Advanced), Problem Solving (Expert)" src="./assets/svg/skills.svg" /></picture>
 </p>
 
 <h4 align="center">🧰 Tools I use every day</h4>
@@ -160,7 +164,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 </details>
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## 💼 Professional Experience
 
@@ -168,7 +172,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 <summary><b>🗺️ Career Journey (newest first)</b></summary>
 <br/>
 <p align="center">
-  <img width="100%" src="./assets/svg/timeline.svg" alt="Career timeline from Bachelor of Computer Science (2020) to Senior Software Engineer at National Quality Stores Foundation (2024 – present)" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/timeline.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/timeline-light.svg"><img width="100%"  alt="Career timeline from Bachelor of Computer Science (2020) to Senior Software Engineer at National Quality Stores Foundation (2024 – present)" src="./assets/svg/timeline.svg" /></picture>
 </p>
 </details>
 
@@ -204,7 +208,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 - Provided **architecture consultation** on technology stack selection and system design trade-offs, helping clients avoid costly late-stage rework
 - Maintained consistent **top-rated delivery** through clear, proactive communication and disciplined on-time, in-scope execution
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## 🚀 Featured Projects
 
@@ -303,7 +307,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 > 💡 **Technical Insight:** Every project follows **Clean Architecture**, ships with **comprehensive documentation**, **automated test coverage**, and **production-ready deployment configurations** — because code that can't be deployed confidently isn't finished.
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## 🏆 Achievements & Certifications
 
@@ -336,7 +340,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 - 🤝 **Mentor & Community Builder** — ICPC Sohag University Community `(12/2021 – 11/2022)`
   *Mentored 1,000+ students in C++, data structures, algorithms, and competitive programming — investing in the next generation of engineers with the same patience and rigour I'd want from a mentor.*
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## 📈 GitHub Analytics
 
@@ -351,7 +355,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 </div>
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## 📊 Engineering Excellence
 
@@ -365,7 +369,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 | **🤝 Collaboration** | Agile/Scrum delivery, clear async communication, knowledge sharing, mentorship, and pair programming — because the best teams build more than the sum of their individual contributors |
 | **🚦 DevOps & Reliability** | CI/CD pipelines with automated testing gates, Infrastructure as Code, centralised logging, health checks, and production monitoring — deploying with confidence, recovering with speed |
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## 📫 Let's Build Something Amazing!
 
@@ -404,7 +408,7 @@ I'm at my best working on problems that are genuinely hard — distributed syste
   <i>🚀 "The best way to predict the future is to create it." – Abraham Lincoln</i>
 </p>
 
-<p align="center"><img width="100%" src="./assets/svg/divider.svg" alt="" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
 ## 🐍 Contribution Snake
 <p align="center">

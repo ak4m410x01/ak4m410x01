@@ -1,0 +1,198 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "locale": "en_US",
+  "path": "/",
+  "meta": {
+    "title": "Abdullah Kamal — Senior Software Engineer | Full Stack .NET & React Developer",
+    "description": "Abdullah Kamal — Senior Software Engineer (3+ yrs) building secure, scalable .NET, ASP.NET Core & React systems with Clean Architecture, CQRS & Microservices.",
+    "keywords": "Abdullah Kamal, ak4m410x01, Senior Software Engineer, Full Stack .NET Developer, ASP.NET Core Developer, C# Developer, React Developer, Next.js, Backend Engineer, Clean Architecture, CQRS, Microservices, Software Engineer Egypt, Software Engineer Cairo, Software Engineer Saudi Arabia, Hire .NET Developer",
+    "ogImage": "og-image.png",
+    "ogAlt": "Abdullah Kamal — Senior Software Engineer, Full Stack .NET & React"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "nav": { "about": "About", "skills": "Skills", "experience": "Experience", "projects": "Projects", "achievements": "Achievements", "contact": "Contact" },
+    "hireMe": "Hire Me",
+    "themeToggle": "Toggle light / dark theme",
+    "langToggle": "العربية",
+    "langToggleLabel": "Switch to Arabic",
+    "menu": "Open menu",
+    "backToTop": "Back to top",
+    "copied": "Email copied to clipboard",
+    "copyEmail": "Copy email",
+    "details": "Details",
+    "viewRepo": "View repository",
+    "all": "All",
+    "present": "Present",
+    "footer": "Designed & built by Abdullah Kamal — no frameworks, just HTML, CSS & JS.",
+    "rights": "All rights reserved."
+  },
+  "hero": {
+    "badge": "Open to Opportunities",
+    "greeting": "Hey, I'm",
+    "name": "Abdullah Kamal",
+    "title": "Senior Software Engineer | Full Stack .NET Developer | Solutions & Systems Architect",
+    "typingPrefix": "I build",
+    "typing": ["production-grade .NET & React systems", "Clean Architecture & CQRS backends", "secure, scalable microservices", "fast, data-driven ERP platforms"],
+    "summary": "3+ years engineering production systems that real organisations depend on — from defence-grade platforms for the Egyptian Armed Forces to large-scale ERP modernisation at the National Quality Stores Foundation.",
+    "ctaPrimary": "Download Resume",
+    "ctaSecondary": "Let's Talk",
+    "location": "Cairo, Egypt",
+    "currently": "Senior Software Engineer @ National Quality Stores Foundation"
+  },
+  "stats": [
+    { "value": 40, "suffix": "%", "label": "less manual reporting", "sub": "ERP dashboards" },
+    { "value": 25, "suffix": "%", "label": "faster DB queries", "sub": "indexing + Redis" },
+    { "value": 99.9, "suffix": "%", "decimals": 1, "label": "uptime", "sub": "defence-grade systems" },
+    { "value": 21, "prefix": "#", "label": "of 300+ teams", "sub": "ICPC ECPC 2022" },
+    { "value": 1000, "suffix": "+", "label": "students mentored", "sub": "ICPC Sohag community" }
+  ],
+  "about": {
+    "title": "About Me",
+    "eyebrow": "Who I am",
+    "lead": "I'm a <strong>Senior Software Engineer</strong> with <strong>3+ years of experience</strong> engineering production-grade systems that real organisations depend on — from defence-grade platforms for the <strong>Egyptian Armed Forces</strong> to large-scale <strong>ERP modernisation</strong> at the National Quality Stores Foundation; I don’t just write code, I think in systems, working at the intersection of <strong>Clean Architecture</strong>, <strong>CQRS</strong>, <strong>Microservices</strong>, and <strong>cloud-native deployment</strong>, bringing the discipline of a competitive programmer who ranked <strong>#21 out of 300+ teams</strong> at <strong>ICPC ECPC 2022</strong>.",
+    "bringTitle": "What I Bring to the Table",
+    "bring": [
+      { "icon": "💻", "title": "Full Stack Depth", "text": "End-to-end ownership from database schema design and query optimisation to responsive, accessible UIs — built to last, not just to ship." },
+      { "icon": "🏗️", "title": "Architecture That Scales", "text": "Fluent in Clean Architecture, Microservices, CQRS, DDD, and the patterns that keep large codebases coherent as they grow and change over time." },
+      { "icon": "☁️", "title": "Cloud-Native & DevOps Ready", "text": "Production experience with Docker, Kubernetes, Azure, AWS, and GitHub Actions CI/CD — deploying with confidence, not fingers crossed." },
+      { "icon": "⚡", "title": "Measurable Performance Gains", "text": "Cut API response times by 20–30% and database query times by 25% through profiling-driven optimisation, strategic indexing, and Redis caching layers." },
+      { "icon": "🛡️", "title": "Security as a First Principle", "text": "JWT, refresh-token rotation, RBAC, policy-based authorisation, OTP/2FA, and secure payment workflows built in from architecture, not added as a patch." },
+      { "icon": "🎯", "title": "Algorithmic Problem-Solving", "text": "ICPC 2022 Finalist (Top 21/300+ teams), active on Codeforces & LeetCode — the kind of analytical thinking that shows up in every system design decision." },
+      { "icon": "🌟", "title": "Leadership & Mentorship", "text": "Mentored 1,000+ students and junior engineers in programming, data structures, and competitive programming, with a focus on building lasting habits, not just answering questions." },
+      { "icon": "📚", "title": "Relentless Learning", "text": "Consistently exploring emerging architectural patterns, cloud-native tooling, and modern .NET features to stay ahead and bring that knowledge into production." }
+    ],
+    "philosophyTitle": "My Development Philosophy",
+    "philosophy": "The measure of good software isn't whether it works on the day it ships — it's whether it can be understood, extended, and trusted a year later. I build with that engineer in mind: security by design, performance backed by data, and architecture that respects the people who maintain it.",
+    "facts": [
+      { "k": "Role", "v": "Senior Software Engineer" },
+      { "k": "Experience", "v": "3+ years in production systems" },
+      { "k": "Location", "v": "Cairo, Egypt" },
+      { "k": "Looking for", "v": "Senior Full Stack / Backend / Tech Lead" },
+      { "k": "Languages", "v": "Arabic (Native) · English (Professional)" }
+    ]
+  },
+  "skills": {
+    "title": "Skills & Expertise",
+    "eyebrow": "What I do with each tool",
+    "cards": [
+      { "title": "Backend & .NET", "level": "Expert", "pct": 95, "text": "Design and ship ASP.NET Core Web APIs, MVC & Minimal APIs on .NET 6–10 with EF Core, Dapper, MediatR, SignalR & gRPC.", "tags": ["C#", "ASP.NET Core", "EF Core", "Dapper", "gRPC", "Hangfire"] },
+      { "title": "Architecture & Design", "level": "Expert", "pct": 92, "text": "Structure systems with Clean Architecture, CQRS, DDD and Microservices so large codebases stay coherent as they grow.", "tags": ["Clean Architecture", "CQRS", "DDD", "Microservices", "SOLID"] },
+      { "title": "Databases & Caching", "level": "Expert", "pct": 90, "text": "Model schemas, tune indexes & queries, and add Redis caching layers — profiling-driven, measured performance gains.", "tags": ["SQL Server", "PostgreSQL", "MongoDB", "Redis", "MySQL"] },
+      { "title": "Security & Identity", "level": "Advanced", "pct": 88, "text": "Build auth into the architecture: JWT + refresh-token rotation, OAuth 2.0 / OIDC, RBAC, policy-based authorisation and OTP/2FA.", "tags": ["JWT", "OAuth 2.0", "OIDC", "RBAC", "Identity"] },
+      { "title": "Frontend & Full Stack", "level": "Advanced", "pct": 82, "text": "Deliver responsive, accessible UIs with React, Next.js and TypeScript — plus Razor Pages & Blazor on the .NET side.", "tags": ["React", "Next.js", "TypeScript", "Tailwind", "Blazor"] },
+      { "title": "DevOps & Cloud", "level": "Advanced", "pct": 82, "text": "Containerise and ship with Docker & Kubernetes, automate CI/CD with GitHub Actions & Jenkins, run on Azure, AWS and NGINX.", "tags": ["Docker", "Kubernetes", "Azure", "AWS", "GitHub Actions"] },
+      { "title": "Testing & Quality", "level": "Advanced", "pct": 85, "text": "Keep releases safe with xUnit / NUnit / Moq, TDD, structured code reviews, Serilog + Seq logging and health checks.", "tags": ["xUnit", "Moq", "TDD", "Serilog", "Seq"] },
+      { "title": "Problem Solving", "level": "Expert", "pct": 93, "text": "ICPC ECPC 2022 rank #21 / 300+. Active on Codeforces & LeetCode; algorithmic thinking applied to every system-design decision.", "tags": ["Algorithms", "Data Structures", "C++", "ICPC"] }
+    ],
+    "allTitle": "Full Skill List",
+    "groups": [
+      { "name": "Backend & .NET Ecosystem", "items": ["C#", ".NET Framework 4.x", ".NET 6/7/8/9/10", "ASP.NET Core", "Web API", "MVC", "Minimal APIs", "Entity Framework Core", "Dapper", "LINQ", "SignalR", "gRPC", "MediatR", "AutoMapper", "Mapster", "FluentValidation", "xUnit", "NUnit", "Moq", "Fluent API", "Background Services", "Hangfire", "Payment & API Integrations", "RabbitMQ", "Node.js", "Spring Boot"] },
+      { "name": "Architecture & Design Patterns", "items": ["Clean Architecture", "Microservices", "CQRS", "Mediator", "Repository Pattern", "Unit of Work", "Specification Pattern", "Factory Pattern", "Strategy Pattern", "SOLID Principles", "DRY", "KISS", "YAGNI", "Domain-Driven Design", "REST API Design", "3-Tier Architecture", "Scalable & Maintainable Systems"] },
+      { "name": "Frontend Development", "items": ["HTML5", "CSS3", "Bootstrap", "Tailwind CSS", "JavaScript (ES6+)", "TypeScript", "jQuery", "Ajax", "Razor Pages", "Blazor", "React", "Next.js", "Responsive Design", "Cross-Browser Compatibility", "UI/UX Principles", "Performance Optimization"] },
+      { "name": "Databases & Caching", "items": ["SQL Server", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Database Design", "Query Optimization", "Indexing", "Stored Procedures", "Views", "Transactions", "ACID Properties", "Data Migration", "Backup & Recovery", "High Availability & Scalability"] },
+      { "name": "DevOps & Cloud Technologies", "items": ["Docker", "Docker Compose", "Kubernetes", "Azure", "AWS", "CI/CD Pipelines", "GitHub Actions", "Jenkins", "NGINX", "HAProxy", "IIS", "Apache", "Load Balancing", "Reverse Proxies", "Monitoring", "Health Checks", "Centralized Logging (Seq)", "Linux Administration", "Production-Ready Deployments"] },
+      { "name": "Security & Identity Management", "items": ["JWT Tokens", "Refresh Tokens", "OAuth 2.0", "OpenID Connect", "ASP.NET Core Identity", "Role-Based Access Control", "Policy-Based Authorization", "Claims Transformation", "Data Encryption", "Input Validation", "XSS & CSRF Protection", "SQL Injection Prevention", "Secure Payment Workflows"] },
+      { "name": "Tools & Platforms", "items": ["Git", "GitHub", "GitLab", "Postman", "Apidog", "Swagger", "Swashbuckle", "Visual Studio", "VS Code", "Rider", "Linux", "Windows Server", "Payment Gateways", "Twilio", "SendGrid", "Serilog", "HealthChecks", "Debugging & Profiling Tools", "AI Agents (Claude, Codex)"] },
+      { "name": "Programming Languages", "items": ["C#", "TypeScript", "JavaScript (ES6+)", "Java", "Python", "C", "C++"] },
+      { "name": "Methodologies & Best Practices", "items": ["Agile", "Scrum", "Kanban", "TDD", "BDD", "Code Reviews", "Pair Programming", "Clean Code", "Refactoring", "Documentation", "API Versioning", "Error Handling", "Performance Testing", "Security Testing", "Scalable Architecture Design"] }
+    ]
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "eyebrow": "Where I've made an impact",
+    "items": [
+      { "role": "Senior Software Engineer", "company": "National Quality Stores Foundation", "period": "10/2024 – Present", "location": "Riyadh, Saudi Arabia", "current": true,
+        "headline": "ERP Modernisation & Performance Engineering", "summary": "Overhauling a legacy ERP platform serving finance, HR, and inventory teams across multiple business units",
+        "bullets": ["Reduced database query execution times by 25% through targeted index design, query refactoring, and a Redis distributed caching layer", "Implemented fine-grained RBAC with complete audit trails across all financial, HR, and inventory modules — no permission gap left unaddressed", "Containerised all application services with Docker, eliminating environment-related deployment failures and making every release predictable", "Delivered real-time cross-department reporting dashboards that reduced manual reporting effort by 40% and accelerated business decisions"] },
+      { "role": "Full Stack Developer", "company": "Egyptian Armed Forces", "period": "05/2025 – 10/2025", "location": "Cairo, Egypt",
+        "headline": "Defence-Grade Systems Engineering", "summary": "Architected and maintained high-availability platforms for national security operations, where downtime and data exposure carry consequences far beyond a standard incident report",
+        "bullets": ["Designed multi-layered security architectures protecting classified operational data against both internal and external threat vectors", "Built real-time system health monitoring and automated alerting pipelines to maintain 99.9% uptime under operational pressure", "Authored and stress-tested comprehensive disaster recovery and business continuity runbooks used by the entire operations team", "Led rigorous QA cycles and structured code reviews ensuring every release met military-grade reliability and security standards"] },
+      { "role": ".NET Developer", "company": "Soft Forte", "period": "09/2024 – 04/2025", "location": "Cairo, Egypt",
+        "headline": "Custom Application Development", "summary": "Built secure, high-performance web applications for a diverse client portfolio while raising the engineering bar across the team",
+        "bullets": ["Refactored legacy projects to Clean Architecture and CQRS, measurably improving testability and cutting new-engineer onboarding time", "Established a unit and integration testing culture that drove production bug rates down by 15% and gave the team genuine confidence in releases", "Integrated third-party services and payment gateways with structured error handling and full transaction rollback support", "Delivered pixel-accurate, fully responsive front-end implementations across all assigned client projects on schedule and within scope"] },
+      { "role": "Back-End Developer (Freelance)", "company": "Upwork", "period": "07/2024 – Present", "location": "Remote", "current": true,
+        "headline": "International Client Engagements", "summary": "Delivering scoped .NET Core solutions for clients across industries and time zones, trusted to work autonomously and communicate technical complexity clearly",
+        "bullets": ["Designed and delivered well-documented, versioned RESTful APIs with thorough automated test coverage for multiple international clients", "Diagnosed and resolved critical performance and stability issues in existing production systems under time pressure with zero service disruption", "Provided architecture consultation on technology stack selection and system design trade-offs, helping clients avoid costly late-stage rework", "Maintained consistent top-rated delivery through clear, proactive communication and disciplined on-time, in-scope execution"] }
+    ]
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "eyebrow": "Things I've built",
+    "insight": "Every project follows <strong>Clean Architecture</strong>, ships with <strong>comprehensive documentation</strong>, <strong>automated test coverage</strong>, and <strong>production-ready deployment configurations</strong> — because code that can't be deployed confidently isn't finished.",
+    "filters": ["RBAC", "Redis", "Docker", "CQRS", "Payments"],
+    "items": [
+      { "icon": "🎖️", "name": "ROCSystem", "url": "https://github.com/ak4m410x01/ROCSystem", "subtitle": "Reserve Officers College System", "period": "06/2025 – 10/2025", "result": "−35% admin processing time", "stack": ["ASP.NET Core", "MVC", "Entity Framework", "Bootstrap", "RBAC"],
+        "bullets": ["Built a secure, multi-tenant .NET platform managing officer records, administrative workflows, and internal scheduling for the Egyptian Reserve Officers College", "Automated complex manual processes, cutting administrative processing time by 35% and reducing data-entry errors significantly", "Implemented military-grade security protocols — hardened access controls, encrypted data at rest, and full audit logging for every sensitive operation", "Designed for modularity and extensibility from the ground up, enabling new functional modules to be added without disrupting existing operations"] },
+      { "icon": "🏢", "name": "ERP Systems", "url": "https://github.com/ak4m410x01/ERP-Systems", "subtitle": "Enterprise Resource Planning Suite", "period": "10/2025 – Present", "result": "−40% manual effort", "stack": ["C#", "ASP.NET Core", "SQL Server", "Redis", "Docker", "Clean Architecture", "RBAC"],
+        "bullets": ["Engineered a production ERP platform unifying finance, HR, inventory, and sales operations across multiple business units with a single, consistent data model", "Implemented granular role-based access control with complete audit trails — every permission change, data access, and transaction recorded and queryable", "Automated core business workflows, reducing manual effort by 40% and removing bottlenecks that previously required human intervention at every step", "Delivered real-time cross-department reporting dashboards that turned raw operational data into actionable business intelligence"] },
+      { "icon": "🛒", "name": "LBSNEE", "url": "https://github.com/ak4m410x01/LBSNEE", "subtitle": "Localised E-Commerce API", "period": "08/2024 – 12/2024", "result": "+30% API response speed", "stack": ["ASP.NET Core Web API", "Redis", "Docker", "PostgreSQL", "Load Balancing"],
+        "bullets": ["Engineered a high-performance shopping API directly connecting customers with regional clothing retailers, optimised for low latency under concurrent load", "Applied advanced Redis caching strategies that delivered a 30% improvement in API response times — measured, not estimated", "Designed a containerised microservices architecture with load balancing that scales horizontally without requiring architectural rework as traffic grows", "Integrated real-time inventory management and order tracking systems keeping product availability data consistently accurate"] },
+      { "icon": "🏠", "name": "Sakany", "url": "https://github.com/ak4m410x01/Sakany", "subtitle": "Real Estate Platform API", "period": "06/2024 – 07/2024", "result": "Refresh-token rotation + SMS", "stack": ["ASP.NET Core", "JWT", "Twilio", "CQRS", "PostgreSQL", "Dapper", "RBAC"],
+        "bullets": ["Built a full-featured real estate API covering property listing, search, rental, purchase, and appointment booking in a single cohesive platform", "Implemented JWT authentication with refresh-token rotation and RBAC — session security handled at the architecture level, not bolted on", "Integrated Twilio for real-time SMS notifications covering appointment confirmations, property status updates, and booking reminders", "Applied CQRS to cleanly separate read and write concerns, optimising query performance without compromising command integrity"] },
+      { "icon": "🛍️", "name": "E-Commerce API", "url": "https://github.com/ak4m410x01/ECommerceAPI", "subtitle": "Full E-Commerce Solution", "period": "05/2024 – 07/2024", "result": "OTP-verified checkout", "stack": ["ASP.NET Core", "Payments", "OTP", "Redis", "Docker", "Microservices"],
+        "bullets": ["Built a production-ready e-commerce backend supporting complete cart, order, checkout, and fulfilment workflows with full transactional integrity", "Integrated Stripe and PayPal payment gateways with secure, OTP-verified checkout flows and automated rollback on failed transactions", "Implemented two-factor authentication for account security and fine-grained authorisation for all sensitive operations", "Designed a microservices-based order processing engine that allows individual services to scale and deploy independently"] },
+      { "icon": "📝", "name": "Examination Platform", "url": "https://github.com/ak4m410x01/Examination-Platform", "subtitle": "Secure Online Assessment System", "period": "02/2024 – 04/2024", "result": "Isolated code execution", "stack": ["ASP.NET Core", "Docker", "Isolated Execution", "Real-time Monitoring"],
+        "bullets": ["Built a tamper-resistant assessment platform with Docker-based code execution sandboxing — every submission isolated, preventing any cross-candidate interference", "Implemented real-time proctoring signals and automated plagiarism detection to enforce academic integrity at scale without manual oversight", "Developed a scalable assessment engine supporting multiple question formats, time constraints, and automated grading with configurable scoring rules", "Enforced submission security through browser activity monitoring and behavioural anomaly detection during live exam sessions"] },
+      { "icon": "💪", "name": "Gym Management Application", "url": "https://github.com/ak4m410x01/Gym-Management", "subtitle": "Fitness Centre Management System", "period": "02/2024 – 03/2024", "result": "Automated billing & renewals", "stack": ["ASP.NET Core", "RBAC", "Scheduling", "Membership Management"],
+        "bullets": ["Built a complete fitness centre management platform with multi-tier RBAC covering admins, trainers, and members — each role seeing only what it needs", "Automated membership billing cycles, renewal reminders, and expiry notifications, eliminating front-desk manual follow-up entirely", "Developed a class and personal training scheduling engine handling bookings, cancellations, waitlists, and facility capacity constraints", "Created a business analytics dashboard giving managers real-time visibility into membership trends, attendance, and revenue performance"] }
+    ]
+  },
+  "achievements": {
+    "title": "Achievements & Education",
+    "eyebrow": "Milestones",
+    "awardsTitle": "Competitive Programming",
+    "awards": [
+      { "icon": "🥇", "title": "ICPC ECPC 2022 — Top 7% (Rank #21 / 300+ Teams)", "org": "Egyptian Collegiate Programming Contest", "date": "08/2022", "text": "Ranked #21 out of 300+ teams, demonstrating advanced problem-solving and algorithm optimization skills." },
+      { "icon": "⚡", "title": "Active Competitive Programmer", "org": "Codeforces & LeetCode — ak4m410x01", "date": "", "text": "Consistently solving complex algorithmic problems — the same analytical discipline that informs every architecture decision I make professionally." }
+    ],
+    "eduTitle": "Education & Certifications",
+    "education": [
+      { "icon": "⚛️", "title": "React Frontend Development Diploma", "org": "Route Academy", "date": "05/2026 – Present", "text": "Comprehensive training in the React ecosystem: hooks, state management, React Router, performance optimization, and component-driven UI development." },
+      { "icon": "🎓", "title": ".NET Developer Program", "org": "Digital Egypt Pioneers Initiative (DEPI)", "date": "05/2024 – 11/2024", "text": "Government-backed intensive program focused on enterprise .NET, Clean Architecture, Microservices, and CQRS — recognised for outstanding capstone project delivery." },
+      { "icon": "📜", "title": "Bachelor of Computer Science", "org": "Faculty of Computers and AI, Sohag University", "date": "10/2020 – 06/2024", "text": "Graduated with a strong grounding in software engineering fundamentals, data structures, algorithms, and systems design." }
+    ],
+    "communityTitle": "Community Leadership",
+    "community": [
+      { "icon": "👨‍🏫", "title": "Technical Instructor", "org": "ATHAR Team", "date": "12/2022 – 11/2023", "text": "Trained 100+ students in Networking Fundamentals and Linux Administration — practical, hands-on sessions focused on building real competence, not just passing exams." },
+      { "icon": "🤝", "title": "Mentor & Community Builder", "org": "ICPC Sohag University Community", "date": "12/2021 – 11/2022", "text": "Mentored 1,000+ students in C++, data structures, algorithms, and competitive programming — investing in the next generation of engineers with the same patience and rigour I'd want from a mentor." }
+    ]
+  },
+  "excellence": {
+    "title": "Engineering Excellence",
+    "eyebrow": "How I work",
+    "items": [
+      { "icon": "🧹", "title": "Code Quality", "text": "Clean Architecture, SOLID principles, and comprehensive test coverage (Unit, Integration, E2E) — writing code that the engineer reading it six months later will actually thank you for" },
+      { "icon": "⚡", "title": "Performance", "text": "Profiling-driven optimisation: targeted indexing, Redis distributed caching, query refactoring, and load balancing — measured improvements, not guesswork" },
+      { "icon": "🛡️", "title": "Security", "text": "JWT with refresh-token rotation, RBAC, policy-based authorisation, input validation, data encryption, and XSS/CSRF/SQL injection prevention — security built in, not bolted on" },
+      { "icon": "📈", "title": "Scalability", "text": "Microservices architecture, Docker/Kubernetes containerisation, cloud-native design, and horizontal scaling strategies — systems that grow with the business without requiring rewrites" },
+      { "icon": "🔧", "title": "Maintainability", "text": "Modular design, thorough inline and API documentation, structured code reviews, meaningful refactoring, and proven design patterns — because long-term upkeep is a feature, not an afterthought" },
+      { "icon": "🤝", "title": "Collaboration", "text": "Agile/Scrum delivery, clear async communication, knowledge sharing, mentorship, and pair programming — because the best teams build more than the sum of their individual contributors" },
+      { "icon": "🚦", "title": "DevOps & Reliability", "text": "CI/CD pipelines with automated testing gates, Infrastructure as Code, centralised logging, health checks, and production monitoring — deploying with confidence, recovering with speed" }
+    ]
+  },
+  "contact": {
+    "title": "Let's Build Something Amazing!",
+    "eyebrow": "Get in touch",
+    "intro": "I'm at my best working on problems that are genuinely hard — distributed systems under real load, enterprise platforms that need to be both secure and maintainable, APIs that other teams depend on. If you're building something like that and want an engineer who takes architecture seriously, let's talk.",
+    "exploringTitle": "Currently Exploring",
+    "exploring": [
+      { "t": "Distributed Systems Design", "d": "Event-driven architectures, eventual consistency, and building for failure in large-scale microservices environments" },
+      { "t": "Advanced Performance Engineering", "d": "High-throughput API design, query profiling at scale, and cache invalidation strategies that actually hold up in production" },
+      { "t": "Cloud-Native Patterns", "d": "Container orchestration, serverless integration, GitOps workflows, and platform engineering best practices" },
+      { "t": "Engineering Leadership", "d": "Architecture decision records, technical mentorship frameworks, and building engineering cultures that produce great software consistently" }
+    ],
+    "openTitle": "Open To",
+    "open": [
+      { "t": "Full-Time Roles", "d": "Senior Full Stack .NET Developer, Software Engineer, Backend Engineer, Technical Lead" },
+      { "t": "Contract & Freelance Projects", "d": "Enterprise application development, API architecture, performance engineering, system design consulting" },
+      { "t": "Technical Collaboration", "d": "Open-source contributions, research prototypes, and meaningful side projects with serious engineers" },
+      { "t": "Knowledge Exchange", "d": "Technical writing, workshop facilitation, conference talks, mentorship, and community leadership" }
+    ],
+    "quote": "“The best way to predict the future is to create it.” – Abraham Lincoln",
+    "emailLabel": "Email",
+    "languagesTitle": "Languages",
+    "languages": "Arabic (Native) · English (Professional working proficiency)"
+  }
+}

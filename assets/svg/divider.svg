@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="8" viewBox="0 0 1200 8" role="img">
   <style>
-  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Tahoma, 'Noto Sans Arabic', 'Geeza Pro', Helvetica, Arial, sans-serif; }
   .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
   .fadeUp { animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) backwards; }
   .fadeIn { animation: fadeIn 1s ease-out backwards; }
@@ -19,11 +19,12 @@
 </style>
   <defs>
     <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0E75B6"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F85D7F"/>
+      <stop offset="0" stop-color="#3B82F6"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F85D7F"/>
     </linearGradient>
-<linearGradient id="shineG"><stop offset="0" stop-color="#0E75B6" stop-opacity="0"/>
-      <stop offset=".3" stop-color="#0E75B6"/><stop offset=".6" stop-color="#8B5CF6"/><stop offset=".85" stop-color="#F85D7F"/>
-      <stop offset="1" stop-color="#F85D7F" stop-opacity="0"/></linearGradient></defs>
+    <linearGradient id="shineG"><stop offset="0" stop-color="#3B82F6" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#3B82F6"/><stop offset=".6" stop-color="#8B5CF6"/><stop offset=".85" stop-color="#F85D7F"/>
+      <stop offset="1" stop-color="#F85D7F" stop-opacity="0"/></linearGradient>
+  </defs>
 
   <rect y="3" width="1200" height="2" rx="1" fill="#30363D"/>
   <rect class="shine" y="2" width="360" height="4" rx="2" fill="url(#shineG)"/>
