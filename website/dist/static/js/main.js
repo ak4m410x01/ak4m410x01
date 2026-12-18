@@ -129,6 +129,43 @@
     if (ev.target.matches("[data-skill-filter]")) filterSkills(ev.target.value);
   });
 
+  document.addEventListener("submit", (ev) => {
+    const form = ev.target.closest("[data-contact-form]");
+    if (!form) return;
+    ev.preventDefault();
+    const status = form.querySelector("[data-form-status]");
+    const data = new FormData(form);
+    const name = String(data.get("name") || "").trim();
+    const email = String(data.get("email") || "").trim();
+    const subject = String(data.get("subject") || "").trim();
+    const message = String(data.get("message") || "").trim();
+    const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!name || !validEmail || !subject || !message) {
+      if (status) {
+        status.textContent = form.dataset.error || "Please fill in all fields with a valid email.";
+        status.className = "form-status err";
+      }
+      form.reportValidity();
+      return;
+    }
+    const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+    const mailto = `mailto:abdullah.kamal0x01@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    if (status) {
+      status.textContent = form.dataset.sending || "Opening your mail app...";
+      status.className = "form-status ok";
+    }
+    window.location.href = mailto;
+    setTimeout(() => {
+      if (status) {
+        status.textContent = form.dataset.success || "Your mail app should open with the message ready to send.";
+        status.className = "form-status ok";
+      }
+      form.reset();
+      const subjectInput = form.querySelector('[name="subject"]');
+      if (subjectInput) subjectInput.value = form.dataset.subjectDefault || subject;
+    }, 400);
+  });
+
   // spotlight hover — CSS reads --mx/--my
   document.addEventListener("pointermove", (ev) => {
     const el = ev.target.closest?.(".spotlight");

@@ -346,12 +346,13 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 <div align="center">
 
-<img height="170" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=ak4m410x01&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&include_all_commits=true" alt="GitHub Stats" />
-<img height="170" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=ak4m410x01&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&exclude_repo=github-readme-stats,ak4m410x01.github.io" alt="Top Languages" />
-
 <img src="https://streak-stats.demolab.com?user=ak4m410x01&theme=radical&hide_border=true&background=0D1117&fire=DD2727&currStreakNum=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub Streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ak4m410x01&theme=react-dark&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" alt="Activity Graph" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ak4m410x01&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&include_all_commits=true" alt="GitHub Stats" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ak4m410x01&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&exclude_repo=github-readme-stats,ak4m410x01.github.io" alt="Top Languages" />
+
+<img width="100%" src="https://github-readme-activity-graph-bay.vercel.app/graph?username=ak4m410x01&theme=react-dark&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" alt="Activity Graph" />
 
 </div>
 

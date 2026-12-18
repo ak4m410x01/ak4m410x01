@@ -294,25 +294,48 @@ def contact(c, ui):
     ]
     ccards = "".join(f'''<a class="c-card card reveal spotlight" href="{e(h)}"{ext(h)}>
         <span class="c-ic">{ICON[i]}</span><span><small>{e(t)}</small><b dir="ltr">{e(v)}</b></span></a>''' for t, v, h, i in cards)
+    form = f'''
+      <form class="contact-form card reveal spotlight" data-contact-form novalidate data-error="{e(k["formError"])}" data-sending="{e(k["formSending"])}" data-success="{e(k["formSuccess"])}" data-subject-default="{e(k["formSubjectDefault"])}">
+        <div class="form-head">
+          <h3>{e(k["formTitle"])}</h3>
+          <p class="muted">{e(PERSON["email"])}</p>
+        </div>
+        <div class="form-grid">
+          <label class="field"><span>{e(k["formName"])}</span><input type="text" name="name" autocomplete="name" required placeholder="{e(k["formName"])}"></label>
+          <label class="field"><span>{e(k["formEmail"])}</span><input type="email" name="email" autocomplete="email" required placeholder="{e(k["formEmail"])}" dir="ltr"></label>
+        </div>
+        <label class="field"><span>{e(k["formSubject"])}</span><input type="text" name="subject" required placeholder="{e(k["formSubject"])}" value="{e(k["formSubjectDefault"])}"></label>
+        <label class="field"><span>{e(k["formMessage"])}</span><textarea name="message" rows="5" required placeholder="{e(k["formMessage"])}"></textarea></label>
+        <div class="form-actions">
+          <button class="btn primary magnetic" type="submit">{ICON["send"]}<span>{e(k["formSend"])}</span></button>
+          <p class="form-status" data-form-status aria-live="polite"></p>
+        </div>
+      </form>'''
     return f'''
 <section id="contact" class="section" aria-labelledby="contact-title">
   <div class="container">
     {section_head(k["eyebrow"], k["title"], "contact")}
     <p class="lead center reveal">{e(k["intro"])}</p>
-    <div class="contact-cards">{ccards}</div>
-    <div class="cta center reveal">
-      <a class="btn primary magnetic" href="{e(PERSON["resume"])}" target="_blank" rel="noopener noreferrer">{ICON["download"]}<span>{e(c["hero"]["ctaPrimary"])}</span></a>
-      <button class="btn ghost magnetic" type="button" data-copy="{e(PERSON["email"])}">{ICON["copy"]}<span>{e(ui["copyEmail"])}</span></button>
+    <div class="contact-layout">
+      <div class="contact-main">
+        {form}
+      </div>
+      <div class="contact-side">
+        <div class="contact-cards">{ccards}</div>
+        <div class="cta reveal">
+          <a class="btn ghost magnetic" href="{e(PERSON["resume"])}" target="_blank" rel="noopener noreferrer">{ICON["download"]}<span>{e(c["hero"]["ctaPrimary"])}</span></a>
+          <button class="btn ghost magnetic" type="button" data-copy="{e(PERSON["email"])}">{ICON["copy"]}<span>{e(ui["copyEmail"])}</span></button>
+        </div>
+      </div>
     </div>
     <div class="grid g2 lists">
-      <div class="card reveal spotlight"><h3>🔭 {e(k["exploringTitle"])}</h3><ul class="kv">{lst(k["exploring"])}</ul></div>
-      <div class="card reveal spotlight"><h3>✅ {e(k["openTitle"])}</h3><ul class="kv">{lst(k["open"])}</ul></div>
+      <div class="card reveal spotlight"><h3>?? {e(k["exploringTitle"])}</h3><ul class="kv">{lst(k["exploring"])}</ul></div>
+      <div class="card reveal spotlight"><h3>? {e(k["openTitle"])}</h3><ul class="kv">{lst(k["open"])}</ul></div>
     </div>
-    <p class="langs reveal">🌍 <strong>{e(k["languagesTitle"])}:</strong> {e(k["languages"])}</p>
-    <p class="closing reveal"><em>🚀 {e(k["quote"])}</em></p>
+    <p class="langs reveal">?? <strong>{e(k["languagesTitle"])}:</strong> {e(k["languages"])}</p>
+    <p class="closing reveal"><em>?? {e(k["quote"])}</em></p>
   </div>
 </section>'''
-
 
 # ------------------------------------------------------------------ SEO
 def json_ld(c, url, other):

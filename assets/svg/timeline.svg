@@ -71,7 +71,7 @@
     <line x1="560.0" y1="438" x2="600.0" y2="438" stroke="#F85D7F" stroke-opacity=".5" stroke-dasharray="4 4"/>
     <rect x="60.5" y="402" width="500" height="72" rx="14" fill="#161B22" stroke="#30363D"/>
     <rect x="556.0" y="416" width="4" height="44" rx="2" fill="#F85D7F"/>
-    <text x="84.0" y="426" text-anchor="start" font-size="13" font-weight="700" fill="#F85D7F" class="mono">07/2024 – Present</text>
+    <text x="84.0" y="426" text-anchor="start" font-size="13" font-weight="700" fill="#F85D7F" class="mono">01/2024 – Present</text>
     <text x="84.0" y="448" text-anchor="start" font-size="17" font-weight="700" fill="#E6EDF3">Back-End Developer (Freelance)</text>
     <text x="84.0" y="467" text-anchor="start" font-size="13.5" fill="#8B949E">Upwork — international clients</text>
     <circle cx="600.0" cy="438" r="9" fill="#F85D7F" class="pulse" style="animation-delay:1.18s"/>

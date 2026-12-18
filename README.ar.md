@@ -267,8 +267,8 @@
 
 <div align="center">
 
-<img height="170" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=ak4m410x01&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&include_all_commits=true" alt="GitHub Stats" />
-<img height="170" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=ak4m410x01&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&exclude_repo=github-readme-stats,ak4m410x01.github.io" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ak4m410x01&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&include_all_commits=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ak4m410x01&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&exclude_repo=github-readme-stats,ak4m410x01.github.io" alt="Top Languages" />
 
 <img src="https://streak-stats.demolab.com?user=ak4m410x01&theme=radical&hide_border=true&background=0D1117&fire=DD2727&currStreakNum=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub Streak" />
 
