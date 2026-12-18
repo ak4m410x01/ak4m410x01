@@ -176,7 +176,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 </p>
 </details>
 
-### 🏢 Senior Software Engineer — *National Quality Stores Foundation*
+### 🏢 Senior Software Engineer | Full-Time — *National Quality Stores Foundation*
 `10/2024 – Present` · 📍 Riyadh, Saudi Arabia
 > **ERP Modernisation & Performance Engineering** – Overhauling a legacy ERP platform serving finance, HR, and inventory teams across multiple business units
 - Reduced database query execution times by **25%** through targeted index design, query refactoring, and a Redis distributed caching layer
@@ -184,7 +184,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 - Containerised all application services with **Docker**, eliminating environment-related deployment failures and making every release predictable
 - Delivered real-time cross-department reporting dashboards that **reduced manual reporting effort by 40%** and accelerated business decisions
 
-### 💂 Full Stack Developer — *Egyptian Armed Forces*
+### 💂 Full Stack Developer | Part-Time — *Egyptian Armed Forces*
 `05/2025 – 10/2025` · 📍 Cairo, Egypt
 > **Defence-Grade Systems Engineering** – Architected and maintained high-availability platforms for national security operations, where downtime and data exposure carry consequences far beyond a standard incident report
 - Designed **multi-layered security architectures** protecting classified operational data against both internal and external threat vectors
@@ -192,7 +192,7 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 - Authored and stress-tested comprehensive **disaster recovery and business continuity** runbooks used by the entire operations team
 - Led rigorous QA cycles and structured code reviews ensuring every release met **military-grade reliability and security standards**
 
-### 💻 .NET Developer — *Soft Forte*
+### 💻 .NET Developer | Part-Time — *Soft Forte*
 `09/2024 – 04/2025` · 📍 Cairo, Egypt
 > **Custom Application Development** – Built secure, high-performance web applications for a diverse client portfolio while raising the engineering bar across the team
 - Refactored legacy projects to **Clean Architecture and CQRS**, measurably improving testability and cutting new-engineer onboarding time
@@ -200,8 +200,8 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 - Integrated third-party services and **payment gateways** with structured error handling and full transaction rollback support
 - Delivered pixel-accurate, fully responsive front-end implementations across all assigned client projects on schedule and within scope
 
-### 🌍 Back-End Developer (Freelance) — *Upwork*
-`07/2024 – Present` · 📍 Remote
+### 🌍 Back-End Developer | Part-Time / Freelance — *Upwork*
+`01/2024 – Present` · 📍 Remote
 > **International Client Engagements** – Delivering scoped .NET Core solutions for clients across industries and time zones, trusted to work autonomously and communicate technical complexity clearly
 - Designed and delivered well-documented, **versioned RESTful APIs** with thorough automated test coverage for multiple international clients
 - Diagnosed and resolved critical performance and stability issues in existing production systems under time pressure with **zero service disruption**
