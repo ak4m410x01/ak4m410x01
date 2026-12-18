@@ -21,6 +21,16 @@
 
 <p><a href="https://drive.google.com/file/d/1tCi71RwozvA6SH-KT-XtZad9-Rx9alqv/view"><img src="https://img.shields.io/badge/📄%20Download%20Resume-4285F4?style=for-the-badge" alt="تحميل السيرة الذاتية"></a> <a href="mailto:abdullah.kamal0x01@gmail.com"><img src="https://img.shields.io/badge/✉️%20Hire%20Me-f85d7f?style=for-the-badge" alt="وظّفني"></a> <a href="https://ak4m410x01.vercel.app/ar/"><img src="https://img.shields.io/badge/🌐%20Portfolio-000000?style=for-the-badge" alt="Portfolio"></a></p>
 
+  <p>
+    <a href="#-لمحة-سريعة"><img src="https://img.shields.io/badge/نظرة_عامة-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Overview" /></a>
+    <a href="#-نبذة-عني"><img src="https://img.shields.io/badge/نبذة_عني-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="About" /></a>
+    <a href="#-المكدس-التقني"><img src="https://img.shields.io/badge/المكدس_التقني-0D1117?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt="Stack" /></a>
+    <a href="#-الخبرات-المهنية"><img src="https://img.shields.io/badge/الخبرات-0D1117?style=for-the-badge&logo=github&logoColor=F85D7F" alt="Experience" /></a>
+    <a href="#-مشاريع-مختارة"><img src="https://img.shields.io/badge/المشاريع-0D1117?style=for-the-badge&logo=github&logoColor=2088FF" alt="Projects" /></a>
+    <a href="#-إحصائيات-github"><img src="https://img.shields.io/badge/الإحصائيات-0D1117?style=for-the-badge&logo=googleanalytics&logoColor=E37400" alt="Analytics" /></a>
+    <a href="#-لنبنِ-شيئًا-مذهلًا-معًا"><img src="https://img.shields.io/badge/وظفني-F85D7F?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire Me" /></a>
+  </p>
+
 </div>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%" alt="" src="./assets/svg/divider.svg" /></picture></p>
@@ -157,7 +167,17 @@
 | 📝 [**Examination Platform**](https://github.com/ak4m410x01/Examination-Platform) | نظام تقييم إلكتروني آمن | ASP.NET Core · Docker · Isolated Execution · Real-time Monitoring | تنفيذ كود معزول |
 | 💪 [**Gym Management Application**](https://github.com/ak4m410x01/Gym-Management) | نظام إدارة مراكز اللياقة | ASP.NET Core · RBAC · Scheduling · Membership Management | أتمتة الفوترة والتجديد |
 
-<sub>👇 افتح أي مشروع لعرض التفاصيل التقنية الكاملة</sub>
+
+<p align="center">
+  <a href="https://github.com/ak4m410x01/Examination_Platform_API"><img width="49%" height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=ak4m410x01&repo=Examination_Platform_API&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=F85D7F" alt="Examination Platform API" /></a>
+  <a href="https://github.com/ak4m410x01/MealsOrderingApplication"><img width="49%" height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=ak4m410x01&repo=MealsOrderingApplication&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=F85D7F" alt="Meals Ordering Application" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ak4m410x01/Sakany"><img width="49%" height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=ak4m410x01&repo=Sakany&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=F85D7F" alt="Sakany" /></a>
+  <a href="https://github.com/ak4m410x01/ECommerceAPI"><img width="49%" height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=ak4m410x01&repo=ECommerceAPI&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=F85D7F" alt="E-Commerce API" /></a>
+</p>
+
+<sub>👇 وسّع أي مشروع أدناه للتفاصيل التقنية الكاملة</sub>
 
 <details>
 <summary><b>🎖️ ROCSystem — نظام كلية ضباط الاحتياط</b> &nbsp;<code>06/2025 – 10/2025</code></summary>
@@ -266,6 +286,12 @@
 
 ## 📈 إحصائيات GitHub
 
+<p align="center">
+  <img src="https://img.shields.io/github/followers/ak4m410x01?label=Followers&style=for-the-badge&color=0D1117&labelColor=F85D7F" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/ak4m410x01?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=0D1117&labelColor=0E75B6" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=ak4m410x01&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ak4m410x01&theme=radical&hide_border=true&background=0D1117&fire=DD2727&currStreakNum=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub Streak" />
 </div>
@@ -306,6 +332,47 @@
 | **🔧 قابلية الصيانة** | تصميم نمطي وتوثيق شامل للكود والـ API ومراجعات كود منظمة وإعادة هيكلة هادفة وأنماط تصميم مُجرّبة — لأن الصيانة طويلة المدى ميزة لا فكرة لاحقة |
 | **🤝 التعاون** | تسليم Agile/Scrum وتواصل واضح غير متزامن ومشاركة المعرفة والإرشاد والبرمجة الثنائية — لأن أفضل الفرق تبني أكثر من مجموع أفرادها |
 | **🚦 DevOps والموثوقية** | خطوط CI/CD مع بوابات اختبار آلية و Infrastructure as Code وسجلات مركزية وفحوصات صحة ومراقبة إنتاجية — نشر بثقة وتعافٍ بسرعة |
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%" alt="" src="./assets/svg/divider.svg" /></picture></p>
+
+## 💡 لماذا يختارني الفريق؟
+
+<table dir="rtl">
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏗️ جاهز للإنتاج</h3>
+      <p>أبني أنظمة تتحمل ضغط الاستخدام الحقيقي والمستخدمين الحقيقيين ومتطلبات العمل — لا مجرد عروض تجريبية.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚡ أثر سريع وقابل للقياس</h3>
+      <p>من تسريع الاستعلامات 25% إلى تقليل التقارير اليدوية 40%، أركز على نتائج واضحة يمكن قياسها.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔒 أمان افتراضي</h3>
+      <p>RBAC وJWT/Refresh Tokens وسجلات التدقيق والتحقق من المدخلات وممارسات OWASP جزء أساسي من التصميم منذ البداية.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🤝 تواصل واضح</h3>
+      <p>أحوّل التعقيد التقني إلى قرارات واضحة للفريق والعملاء وأصحاب المصلحة.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧩 ملكية كاملة للميزة</h3>
+      <p>من Backend والواجهة وقاعدة البيانات إلى DevOps والتسليم — أستطيع قيادة الميزة من البداية للنهاية.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🚀 جاهز للإضافة الفورية</h3>
+      <p>متاح لأدوار Senior .NET / Full Stack / Backend عن بُعد أو مع نقاش الانتقال، مع تركيز على أثر سريع.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="mailto:abdullah.kamal0x01@gmail.com"><img src="https://img.shields.io/badge/تواصل_عبر_البريد-F85D7F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/ak4m410x01"><img src="https://img.shields.io/badge/تواصل_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://ak4m410x01.vercel.app"><img src="https://img.shields.io/badge/شاهد_المعرض-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+</p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%" alt="" src="./assets/svg/divider.svg" /></picture></p>
 

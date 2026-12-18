@@ -32,16 +32,15 @@
     <a href="https://ak4m410x01.vercel.app"><img src="https://img.shields.io/badge/🌐%20Portfolio-000000?style=for-the-badge" alt="Portfolio"></a>
   </p>
 
-  <sub>
-    <a href="#-at-a-glance">At a Glance</a> •
-    <a href="#-about-me">About</a> •
-    <a href="#-technical-stack">Stack</a> •
-    <a href="#-professional-experience">Experience</a> •
-    <a href="#-featured-projects">Projects</a> •
-    <a href="#-achievements--certifications">Achievements</a> •
-    <a href="#-github-analytics">Stats</a> •
-    <a href="#-lets-build-something-amazing">Contact</a>
-  </sub>
+  <p>
+    <a href="#-at-a-glance"><img src="https://img.shields.io/badge/Overview-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Overview" /></a>
+    <a href="#-about-me"><img src="https://img.shields.io/badge/About-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="About" /></a>
+    <a href="#-technical-stack"><img src="https://img.shields.io/badge/Stack-0D1117?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt="Stack" /></a>
+    <a href="#-professional-experience"><img src="https://img.shields.io/badge/Experience-0D1117?style=for-the-badge&logo=github&logoColor=F85D7F" alt="Experience" /></a>
+    <a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-0D1117?style=for-the-badge&logo=github&logoColor=2088FF" alt="Projects" /></a>
+    <a href="#-github-analytics"><img src="https://img.shields.io/badge/Analytics-0D1117?style=for-the-badge&logo=googleanalytics&logoColor=E37400" alt="Analytics" /></a>
+    <a href="#-lets-build-something-amazing"><img src="https://img.shields.io/badge/Hire_Me-F85D7F?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire Me" /></a>
+  </p>
 </div>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
@@ -225,6 +224,16 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 | 📝 [**Examination Platform**](https://github.com/ak4m410x01/Examination-Platform) | Secure Online Assessment System | ASP.NET Core · Docker sandboxing | 🧪 Isolated code execution |
 | 💪 [**Gym Management**](https://github.com/ak4m410x01/Gym-Management) | Fitness Centre Management System | ASP.NET Core · RBAC · Scheduling | 🤖 Automated billing & renewals |
 
+
+<p align="center">
+  <a href="https://github.com/ak4m410x01/Examination_Platform_API"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ak4m410x01&repo=Examination_Platform_API&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=F85D7F" alt="Examination Platform API" /></a>
+  <a href="https://github.com/ak4m410x01/MealsOrderingApplication"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ak4m410x01&repo=MealsOrderingApplication&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=F85D7F" alt="Meals Ordering Application" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ak4m410x01/Sakany"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ak4m410x01&repo=Sakany&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=F85D7F" alt="Sakany" /></a>
+  <a href="https://github.com/ak4m410x01/ECommerceAPI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ak4m410x01&repo=ECommerceAPI&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=F85D7F" alt="E-Commerce API" /></a>
+</p>
+
 <sub>👇 Expand any project below for the full technical breakdown</sub>
 
 </div>
@@ -345,6 +354,13 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 
 ## 📈 GitHub Analytics
 
+<p align="center">
+  <img src="https://img.shields.io/github/followers/ak4m410x01?label=Followers&style=for-the-badge&color=0D1117&labelColor=F85D7F" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/ak4m410x01?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=0D1117&labelColor=0E75B6" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=ak4m410x01&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
+
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ak4m410x01&theme=radical&hide_border=true&background=0D1117&fire=DD2727&currStreakNum=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub Streak" />
 </div>
@@ -385,6 +401,47 @@ I'm a **Senior Software Engineer** with **3+ years of experience** engineering p
 | **🔧 Maintainability** | Modular design, thorough inline and API documentation, structured code reviews, meaningful refactoring, and proven design patterns — because long-term upkeep is a feature, not an afterthought |
 | **🤝 Collaboration** | Agile/Scrum delivery, clear async communication, knowledge sharing, mentorship, and pair programming — because the best teams build more than the sum of their individual contributors |
 | **🚦 DevOps & Reliability** | CI/CD pipelines with automated testing gates, Infrastructure as Code, centralised logging, health checks, and production monitoring — deploying with confidence, recovering with speed |
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
+
+## 💡 Why Teams Hire Me
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏗️ Built for Production</h3>
+      <p>I design systems that survive real traffic, real users, and real business pressure — not just demo day.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚡ Fast, Measurable Impact</h3>
+      <p>From 25% faster queries to 40% less manual reporting, I focus on outcomes you can measure.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔒 Secure by Default</h3>
+      <p>RBAC, JWT/refresh-token flows, audit trails, validation, and OWASP-minded delivery are built in from day one.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🤝 Clear Communication</h3>
+      <p>I translate technical complexity into clear decisions for stakeholders, teams, and clients.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧩 Full-Stack Ownership</h3>
+      <p>Backend, frontend, database, DevOps, and delivery — I can own a feature end-to-end.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🚀 Ready to Contribute</h3>
+      <p>Senior .NET / Full Stack / Backend roles, remote or relocation-ready, with immediate impact.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="mailto:abdullah.kamal0x01@gmail.com"><img src="https://img.shields.io/badge/Let's_Talk-Email-F85D7F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/ak4m410x01"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://ak4m410x01.vercel.app"><img src="https://img.shields.io/badge/See_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+</p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%"  alt="" src="./assets/svg/divider.svg" /></picture></p>
 
