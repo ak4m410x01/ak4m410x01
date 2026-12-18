@@ -267,12 +267,30 @@
 ## 📈 إحصائيات GitHub
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=ak4m410x01&theme=radical&hide_border=true&background=0D1117&fire=DD2727&currStreakNum=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub Streak" />
+</div>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ak4m410x01&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&include_all_commits=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ak4m410x01&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&exclude_repo=github-readme-stats,ak4m410x01.github.io" alt="Top Languages" />
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ak4m410x01&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&include_all_commits=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ak4m410x01&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF&exclude_repo=github-readme-stats,ak4m410x01.github.io" alt="Top Languages" />
+</div>
 
-<img src="https://streak-stats.demolab.com?user=ak4m410x01&theme=radical&hide_border=true&background=0D1117&fire=DD2727&currStreakNum=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub Streak" />
+<div align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ak4m410x01&theme=github_dark" alt="Profile Details" />
+</div>
 
+<div align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ak4m410x01&theme=github_dark" alt="Repos Per Language" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ak4m410x01&theme=github_dark" alt="Most Commit Language" />
+</div>
+
+<div align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ak4m410x01&theme=github_dark" alt="Stats Summary" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ak4m410x01&theme=github_dark&utcOffset=2" alt="Productive Time" />
+</div>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph-bay.vercel.app/graph?username=ak4m410x01&theme=react-dark&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" alt="Activity Graph" />
 </div>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svg/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/svg/divider-light.svg"><img width="100%" alt="" src="./assets/svg/divider.svg" /></picture></p>
